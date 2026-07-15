@@ -13,7 +13,10 @@ Ammo bags now start with **150%** ammo until you level the **Extra Lead** skill.
 Trip mines are unchanged, however shaped charges are no longer a default feature. They require the **Shaped Charge** skill like they did pre-2016, with each level granting **4** shaped charges (up to **12**).
 
 # Sentry Guns (Technician)
-No longer consumes ammo to place.
+No longer consumes ammo to place. Silent sentries have been removed from the game.
+
+# Armor Bag
+Removed from the game.
 
 # Ordnance Bag & Grenade Cases
 Grenades now recharge, so the related deployables have been removed from the game.
