@@ -1,7 +1,7 @@
 Perk decks have been removed from the game and their effects have been added to the **Specialist** skill tree. To prevent that page from becoming incredibly long, all the perks that survived, were removed, or were changed will be listed here.
 
 # Crew Chief
-Currently not included.
+Removed from the game.
 
 # Muscle
 All perks are available. 800-pound Gorilla's healing has been changed to a flat 1 health every 5 seconds.
