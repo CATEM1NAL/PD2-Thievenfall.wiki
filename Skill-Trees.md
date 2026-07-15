@@ -13,7 +13,7 @@ No substantial changes here other than the removal of **Hostage Taker** and **Gr
 **Bullseye** has been removed entirely and the armour bonus normally associated with the **ICTV** is now its own skill. Due to grenades being on a cooldown, the grenade on ammo pickup effect has been reworked to instead reduce the cooldown on ammo pickup.
 
 # Technician
-Shaped charges are no longer a default feature and now require a skill, like pre-update 100. **Kickstarter** is now guaranteed to work, and drill auto-restart is 50%/100% instead of +10%/+20%. **Body Expertise** now applies to all weapons, go nuts.
+**Kickstarter** is now guaranteed to work, and drill auto-restart is 50%/100% instead of +10%/+20%. **Body Expertise** now applies to all weapons, go nuts.
 
 # Specialist
 A new page that contains trees based around perk deck effects.
