@@ -1,4 +1,4 @@
-Perk decks have been removed from the game and their effects have been added to the **Specialist** skill tree. To prevent that page from becoming incredibly long, all the perks that survived, were removed, or were changed will be listed here.
+Perk decks have been removed from the game and their effects have been added to the **Specialist** [skill tree](https://github.com/CATEM1NAL/PD2-Criminal-Dusk/wiki/Skill-Trees). To prevent that page from becoming incredibly long, all the perks that survived, were removed, or were changed will be listed here.
 
 # Crew Chief
 Removed from the game.
