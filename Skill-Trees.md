@@ -16,7 +16,7 @@ No substantial changes here other than the removal of **Hostage Taker** and **Gr
 **Kickstarter** is now guaranteed to work, and drill auto-restart is 50%/100% instead of +10%/+20%. **Body Expertise** now applies to all weapons, go nuts.
 
 # Specialist
-A new page that contains trees based around perk deck effects. For more information on what was kept, removed, or changed, refer to the Perk Decks page.
+A new page that contains trees based around perk deck effects. For more information on what was kept, removed, or changed, refer to the [Perk Decks](https://github.com/CATEM1NAL/PD2-Criminal-Dusk/wiki/Perk-Decks) page.
 
 # Outcast
 A new page that contains a tree dedicated to skills that were removed from the game (Veteran), a tree dedicated to weapon stat boosts (Gunsmith), and a tree dedicated to skills that are unused (Rejected).
