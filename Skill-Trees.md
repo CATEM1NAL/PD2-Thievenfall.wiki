@@ -4,11 +4,18 @@ Every skill in the game has been split into the parts that make it up, meaning t
 
 Generally speaking, passive health regen/armour recovery skills have been removed from the game. That means no **Hostage Taker**, no **Bullseye**, no **Grinder**, and no **Lust For Life**. The remaining healing skills are now all flat healing and have been nerfed to not be the centrepiece of a build.
 
+Skills that apply to specific weapon classes have been simplified and in some cases made general, so they apply to all weapons instead.
+
 # Mastermind
-No substantial changes here other than the removal of **Hostage Taker** and **Graze** being reworked to require headshots.
+No substantial changes here other than the removal of **Hostage Taker** and **Graze** being reworked to require headshots. An unused skill that gives FAKs the chance to restore downs has been added to the medic tree.
 
 # Enforcer
-**Bullseye** has been removed entirely and the **30%** armour bonus normally associated with the **ICTV** is now its own skill.
+**Bullseye** has been removed entirely and the armour bonus normally associated with the **ICTV** is now its own skill. Due to grenades being on a cooldown, the grenade on ammo pickup effect has been reworked to instead reduce the cooldown on ammo pickup.
+
+# Technician
+Shaped charges are no longer a default feature and now require a skill, like pre-update 100. **Kickstarter** is now guaranteed to work, and drill auto-restart is 50%/100% instead of +10%/+20%. **Body Expertise** now applies to all weapons, go nuts.
+
+Sentries no longer consume ammo to place.
 
 # Specialist
 A new page that contains trees based around perk deck effects.
