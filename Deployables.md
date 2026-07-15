@@ -4,7 +4,7 @@ Deployables in _Criminal Dusk_ have been changed quite substantially, with asset
 Doctor bags now start with **1** charge until you level the **Blood Bank** skill. This increases the max charges to **2** and then **3**, while asset placed doctor bags have **4** charges. The **Field Surgeon** skill allows you to carry up to **3** doctor bags, for a total of **9** charges.
 
 # First Aid Kits (Mastermind)
-Number of FAKs has changed from **4**/**11**/**14** to **4**/**7**/**10**. An unused skill has been restored that gives FAKs a **50%** chance to restore a down on use.
+Number of FAKs has changed from **4**/**11**/**14** to **4**/**7**/**10**. An unused skill has been restored that gives FAKs a chance to restore a down on use.
 
 # Ammo Bags (Enforcer)
 Ammo bags now start with **150%** ammo until you level the **Extra Lead** skill. This increases the max ammo to **300%** and then **450%**, while asset placed ammo bags have **600%**. The **Stockpile** skill allows you to carry up to **3** ammo bags, for a total of **1350%** ammo.
