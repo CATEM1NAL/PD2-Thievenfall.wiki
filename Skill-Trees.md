@@ -15,8 +15,6 @@ No substantial changes here other than the removal of **Hostage Taker** and **Gr
 # Technician
 Shaped charges are no longer a default feature and now require a skill, like pre-update 100. **Kickstarter** is now guaranteed to work, and drill auto-restart is 50%/100% instead of +10%/+20%. **Body Expertise** now applies to all weapons, go nuts.
 
-Sentries no longer consume ammo to place.
-
 # Specialist
 A new page that contains trees based around perk deck effects.
 
