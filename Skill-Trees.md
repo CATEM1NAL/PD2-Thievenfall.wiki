@@ -10,7 +10,7 @@ Skills that apply to specific weapon classes have been simplified and in some ca
 **Hostage Taker** was removed, **Graze** was reworked to require headshots, and **Aggressive Reload** now applies to any single fire weapon.
 
 # Enforcer
-**Bullseye** has been removed entirely and the armour bonus normally associated with the **ICTV** is now its own skill. Due to grenades being on a cooldown, the grenade on ammo pickup effect has been reworked to instead reduce the cooldown on ammo pickup.
+**Bullseye** has been removed entirely. Due to grenades being on a cooldown, the grenade on ammo pickup effect has been reworked to instead reduce the cooldown on ammo pickup.
 
 # Technician
 **Kickstarter** is now guaranteed to work, and drill auto-restart is 50%/100% instead of +10%/+20%. **Body Expertise** now applies to all weapons, go nuts.
