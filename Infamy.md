@@ -13,4 +13,5 @@ The infamy rewards that normally get given from infamy 1-100 have been condensed
 11. **Specialist** mask, 5% more XP.
 12. **Tiger Stripe** gloves, **Steel Rust** & **Splintered** weapon colours, **Slide** join stinger, **Handy Blunderbuss** charm.
 13. **Unimatrix** suit, **Raw Surface** weapon colour, **Here We Go** join stinger.
+
 ...
