@@ -61,3 +61,5 @@ The infamy rewards that normally get given from infamy 1-100 have been condensed
 
 # ⚜
 52. +1 skill point, **Boardroom Havoc** suit, **Vile Carny** mask, **Digital Pistons** gloves, **Chromatic Break** weapon colour, **Red Drop** charm.
+
+After reaching infamy 52, you cannot infamy any further.
