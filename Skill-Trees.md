@@ -7,7 +7,7 @@ Generally speaking, passive health regen/armour recovery skills have been remove
 Skills that apply to specific weapon classes have been simplified and in some cases made general, so they apply to all weapons instead.
 
 # Mastermind
-No substantial changes here other than the removal of **Hostage Taker** and **Graze** being reworked to require headshots.
+**Hostage Taker** was removed, **Graze** was reworked to require headshots, and **Aggressive Reload** now applies to any single fire weapon.
 
 # Enforcer
 **Bullseye** has been removed entirely and the armour bonus normally associated with the **ICTV** is now its own skill. Due to grenades being on a cooldown, the grenade on ammo pickup effect has been reworked to instead reduce the cooldown on ammo pickup.
