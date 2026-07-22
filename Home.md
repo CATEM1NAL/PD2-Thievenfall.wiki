@@ -1,1 +1,3 @@
-Welcome to the PD2-Criminal-Dusk wiki!
+PAYDAY 2: Criminal Dusk is a broad gameplay overhaul that touches basically all aspects of the game. Progression, balancing, weapon mechanics, skills - if you can think of it, there's probably been some kind of change made. This wiki aims to document all the changes in as much detail as possible, but due to the breadth of changes it might take a while for this to become a complete information source.
+
+Currently the wiki is **incomplete**.
