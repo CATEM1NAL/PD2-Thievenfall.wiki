@@ -49,7 +49,7 @@ Still exists, but drastically reworked. It now fully decays every 2 seconds and 
 Removed from the game.
 
 # Kingpin
-Injector unlocks at level 40. All other perks are included.
+Injector unlocks at level 40, but the base effect has been nerfed from **75%** healing to **25%** healing. All other perks are included, and a new skill has been added that increases the healing effect up to **50%**/**75%** for a point investment.
 
 # Sicario
 Smoke bomb unlocks at level 20. All other perks were removed.
