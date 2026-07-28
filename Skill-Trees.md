@@ -7,15 +7,15 @@ Generally speaking, passive health regen/armour recovery skills have been remove
 Skills that apply to specific weapon classes have been simplified and in some cases made general, so they apply to all weapons instead.
 
 # Mastermind
-**Hostage Taker** was removed, **Graze** was reworked to require headshots, and **Aggressive Reload** now applies to any single fire weapon.
+**Graze** was reworked to require headshots, and **Aggressive Reload** now applies to any single fire weapon.
 
 # Enforcer
-**Bullseye** has been removed entirely. Due to grenades being on a cooldown, the grenade on ammo pickup effect has been reworked to instead reduce the cooldown on ammo pickup. **Bulletstorm Basic** has been extended from **5** seconds to **10** seconds.
+Due to grenades being on a cooldown, the grenade on ammo pickup effect has been reworked to instead reduce the cooldown on ammo pickup. **Bulletstorm Basic** has been extended from **5** seconds to **10** seconds.
 
 # Technician
 **Kickstarter** is now guaranteed to work, and drill auto-restart is 50%/100% instead of +10%/+20%. **Body Expertise** now applies to all weapons, go nuts.
 
-**Lock n' Load** has been reworked - it now requires **3** kills instead of **2** kills and is based on how many bullets are currently in your mag, rather than your total mag size. This means it applies to every full-auto weapon and the reload speed encourages mag dumping rather than using small mag weapons (though weapons with small mags will be able to benefit from the max reload speed more!). Having more than **30** bullets in your mag grants no extra reload speed.
+**Lock n' Load** has been reworked - it now requires **3** kills instead of **2** kills and is based on how many bullets are currently in your mag, rather than your total mag size. This means it applies to every full-auto weapon and the reload speed encourages mag dumping rather than using small mag weapons (though weapons with small mags will be able to benefit from the max reload speed more!). Having more than **30** bullets in your mag when you reload results in no speed increase.
 
 # Specialist
 A new page that contains trees based around perk deck effects. For more information on what was kept, removed, or changed, refer to the [Perk Decks](https://github.com/CATEM1NAL/PD2-Criminal-Dusk/wiki/Perk-Decks) page.
