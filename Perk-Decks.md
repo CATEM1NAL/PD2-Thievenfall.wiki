@@ -43,7 +43,7 @@ The base perks that allow you to store health are included. **Perfect Line** and
 Still exists, but drastically reworked. It now fully decays every 2 seconds and damage absorption is constantly applied over each 2 second period, turning it into something that requires constant damage to maintain. Instead of **1** absorption every 30 damage, it is now **0.5** absorption. The upgrade that changes the damage threshold from **30** to **25** has been buffed to **20** damage instead, and the max stacks have been reduced from **600** to **480** (changing the absorption cap from **20**/**24** to **8**/**12**).
 
 # Anarchist
-**Lust for Life** and immunity on armour break have been removed, but everything else still exists. The health-to-armour perks have been reworked to provide flat armour amounts while decreasing your health an increasing amount for each level.
+**Lust for Life** and immunity on armour break have been removed, but everything else still exists. The health-to-armour perks have been reworked to provide flat armour amounts while decreasing your health an increasing amount for each level. The unique armour regen that you get from Anarchist 1/9 exists as the capstone for the armour skill, and has been reworked - it doubles the base armour regen time and regens half of your max armour. Otherwise it still functions like vanilla; it cannot be accelerated, and will always regen even while in combat.
 
 # Biker
 Removed from the game.
