@@ -49,22 +49,22 @@ Still exists, but drastically reworked. It now fully decays every 2 seconds and 
 Removed from the game.
 
 # Kingpin
-Injector unlocks at level 40, but the base effect has been nerfed from **75%** healing to **25%** healing. All other perks are included, and a new skill has been added that increases the healing effect up to **50%**/**75%** for a point investment.
+Injector unlocks at level 80, but the base effect has been nerfed from **75%** healing to **25%** healing. All other perks are included, and a new skill has been added that increases the healing effect up to **50%**/**75%** for a point investment.
 
 # Sicario
-Smoke bomb unlocks at level 20. All other perks were removed.
+Smoke bomb unlocks at level 40. All other perks were removed.
 
 # Stoic
 All perks are included, but Stoic has been heavily reworked. Damage ticks now occur 5 times a second for 6 seconds, making the health drain much faster - to compensate, you no longer take any initial damage - **all** damage taken becomes damage ticks.
 
 # Tag Team
-Gas dispenser unlocks at level 30, however the base effect was significantly nerfed. It now only heals 2 health (1 health for dispenser target) and the time extension on kill has been decreased from 1.3 seconds to 1 second. All other perks are included, but the damage absorption was halved from 2 per kill to 1.
+Gas dispenser unlocks at level 60, however the base effect was significantly nerfed. It now only heals 2 health (1 health for dispenser target) and the time extension on kill has been decreased from 1.3 seconds to 1 second. All other perks are included, but the damage absorption was halved from 2 per kill to 1.
 
 # Hacker
-Pocket ECM unlocks at level 10. All other perks were removed.
+Pocket ECM unlocks at level 20 and now benefits from ECM skills. All other perks were removed.
 
 # Leech
-Leech ampule unlocks at level 50. All other perks are included.
+Leech ampule unlocks at level 100. All other perks are included.
 
 # Copycat
 **Tactical Reload** and **Is This Your Bullet?** are both included, the other perks were removed.
