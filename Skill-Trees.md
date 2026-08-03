@@ -7,7 +7,7 @@ Generally speaking, passive health regen/armour recovery skills have been remove
 Skills that apply to specific weapon classes have been simplified and in some cases made general, so they apply to all weapons instead.
 
 # Mastermind
-**Graze** was reworked to require headshots, and **Aggressive Reload** now applies to any single fire weapon.
+**Graze** was reworked to require headshots, both **Aggressive Reload** and **Ammo Efficiency** now apply to any single fire weapon.
 
 # Enforcer
 Due to grenades being on a cooldown, the grenade on ammo pickup effect has been reworked to instead reduce the cooldown on ammo pickup. **Bulletstorm Basic** has been extended from **5** seconds to **10** seconds.
