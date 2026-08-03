@@ -7,7 +7,7 @@ All weapon categories have a movement speed penalty, with the bigger weapons hav
 By default, all weapons now lose all ammo left in the mag when you reload. Weapons with animations where you clearly retain ammo or weapons where you hand-load rounds are not affected by this.
 
 # Tactical Reloads
-By default, all weapons can now hold an extra bullet in the chamber if you reload with at least one bullet left. Weapons where this would logically not apply (closed bolt weapons, revolvers, bows, etc) do not have this feature.
+By default, all weapons can now hold an extra bullet in the chamber if you reload with at least one bullet left. Weapons where this would logically not apply (open bolt weapons, revolvers, bows, etc) do not have this feature.
 
 # Melee
 Feels smoother across the board. You can now sprint with melee weapons and begin interactions while charging, and charge speeds have been improved for all melee weapons (though the bonus from charging is nowhere near as large). The time between melee attacks has also been adjusted to better match the actual animations, which is especially noticeable for any weapon using the axe animation set (the time between swings is *much* faster now).
