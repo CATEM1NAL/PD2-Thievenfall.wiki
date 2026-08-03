@@ -14,7 +14,7 @@ Ammo bags now start with **150%** ammo until you level the **Extra Lead** skill.
 Asset placed ammo bags carry **600%** ammo and grant the **Bulletstorm Basic** effect.
 
 # Trip Mines & Shaped Charges (Technician)
-Trip mines are unchanged, however shaped charges and sensor mines are no longer a default feature. Shaped charges now require a skill like they did pre-2016, with each level granting **4** shaped charges (up to **12**). Sensor mines also require a skill, but have been similarly buffed to mark *any* NPC that walks through them, even in loud. Marking builds are now a thing.
+Trip mines no longer come with the sensor mode, and shaped charges are no longer a default feature. Shaped charges now require a skill like they did pre-2016, with each level granting **4** shaped charges (up to **12**). Sensor mines also require a skill, but have been similarly buffed to mark *any* NPC that walks through them, even in loud. Marking builds are now a thing.
 
 # Sentry Guns (Technician)
 No longer consumes ammo to place. Silent sentries have been removed from the game.
