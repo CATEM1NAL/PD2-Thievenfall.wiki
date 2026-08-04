@@ -40,4 +40,4 @@ After completing Crude Awakening the final heist is White House, and then the ca
 # Post-Game
 Once the campaign has been completed, the game will allow you to keep playing. All heists are played on Death Sentence and are randomly chosen - once a heist has been played, it will be removed from the heist pool until all the other heists have also been played. You do not need to finish a heist for it to be removed from the pool. Failing will ensure that the heist is unplayable until the next cycle begins.
 
-Professional Mode doesn't do anything in the post-game.
+If Professional Mode is enabled and you fail a heist your progress will still be reset, and you will need to play the entire campaign again.
