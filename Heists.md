@@ -1,34 +1,41 @@
+Most heists haven't received any major changes outside of a few global changes to how the game works. The biggest of these is the removal of stealth from most heists in the game - after masking up the heist will automatically go loud after a few seconds.
+
+A select few heists that force you to start masked up in vanilla have had their spawns changed to start unmasked instead. These are **Train Heist**, **The Diamond**, **Bomb: Dockyard**, **Yacht Heist**, **Diamond Heist**, **Border Crossing**, **Breakfast in Tijuana**, **Buluc's Mansion** and **Lost in Transit**.
+
+Every heist has had a new default outfit set, though a lot of heists have their default outfit set to the default suit. This won't be visually apparent unless you have a mod that forces default outfits to be equipped, as custom suits will still take priority over them.
+
+# Campaign
 Instead of being able to choose which heists you want to play, the game is structured with a linear campaign. Each player saves their own campaign progress individually.
 
 As part of the campaign setup, downs are now persistent - if you finish a heist with 1 down left, you start the next heist with 1 down. If you finish a heist in custody, you start the next heist in custody. Failing a heist moves you backwards one heist and resets your downs, while finishing a heist moves you forward. If the "Professional Mode" option is enabled in the mod options, then failure instead causes you to lose *all* campaign progress and you must start again.
 
 While not necessary for playing the game and not explained anywhere, the campaign itself is internally divided into "chapters":
 
-# PAYDAY: The Heist
+## PAYDAY: The Heist
 The first five heists are **First World Bank**, **Panic Room**, **Counterfeit**, **Undercover**, and **No Mercy**. The versions of these heists in PAYDAY 2 don't really have any ties to PAYDAY 2's story, so they can conceivably be recreations of the PDTH heists. The heist order is representative of the order found in PDTH's menu.
 
 During this section of the campaign, the difficulty names are replaced with PDTH equivalents.
 
-# Crash Course
+## Crash Course
 Heists 6 to 8 are the tutorials. Primarily because I thought this would be funny, and partly because even Dallas in these tutorials is incredulous at Bain forcing him to learn the ropes, so canonically this DOES happen. The second day of the loud tutorial is not included as it requires you to dominate a cop, something that you might not be able to do.
 
 During this section of the campaign, failing does not move you backwards (Professional Mode will still reset you though).
 
-# Meeting Vlad
+## Meeting Vlad
 Heists 9 to 13 are Vlad's early heists, with Harvest & Trustee in the middle to break it up. These heists are canonically the first thing the gang ever did in D.C., with Four Stores' intro lines even saying that it is *the* very first heist.
 
-# Moving Up
+## Moving Up
 Heists 14 to 20 are a mix of Hector and Elephant heists, ending on Rats day 1.
 
-# Post Launch
+## Post Launch
 Everything from heist 21 onwards is post-launch content, which canonically happen in the order that they were released.
 
-# Bopocalypse
+## Bopocalypse
 The post-2019 DLC heists are hard to pin down on a timeline because Starbreeze claimed that they occurred at the same time as the final heists, around the time of Hell's Island. I chose to depict this as multiple smaller campaigns occurring side-by-side, starting after Shacklethorne Auction.
 
 The heists will alternate between the Silk Road (Mexico) heists and the City of Gold (LA) heists. Once all 8 heists have been completed, Hell's Island happens, followed by the Texas Heat heists. I'm unsure as to whether Starbreeze fucked up or intentionally did this, but the heisters depicted on the Texas Heat artworks crossover with the Silk Road and City of Gold artworks. The only possible lore implication from this is that Texas Heat occurs *after* both of those campaigns have finished, so the duplicate heisters can appear together.
 
 After completing Crude Awakening the final heist is White House, and then the campaign is over.
 
-# Post-Game
+## Post-Game
 Once the campaign has been completed, the game will allow you to keep playing. All heists are played on Death Sentence and are randomly chosen - once a heist has been played, it will be removed from the heist pool until all the other heists have also been played. You do not need to finish a heist for it to be removed from the pool, failing will ensure that the heist is unplayable until the next cycle begins.
