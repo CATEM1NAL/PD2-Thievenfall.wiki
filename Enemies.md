@@ -10,6 +10,9 @@ The base headshot multiplier is **2x**, so the main one-shot breakpoints are **5
 
 These values _do not_ change across difficulties.
 
+# Tasers
+Tasers will knock out players faster on higher difficulties, but you no longer lose health when being revived after this happens.
+
 # Cloakers
 Cloakers will now cuff players instead of down them. This makes Inspire less effective but makes players kicked by cloakers much safer to revive, as the uncuff interaction is significantly faster (or you can just wait out the timer and not worry about them at all). Bots will still go down to cloakers and require saving.
 
