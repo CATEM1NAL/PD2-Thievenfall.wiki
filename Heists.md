@@ -37,5 +37,5 @@ The heists will alternate between the Silk Road (Mexico) heists and the City of 
 
 After completing Crude Awakening the final heist is White House, and then the campaign is over.
 
-## Post-Game
+# Post-Game
 Once the campaign has been completed, the game will allow you to keep playing. All heists are played on Death Sentence and are randomly chosen - once a heist has been played, it will be removed from the heist pool until all the other heists have also been played. You do not need to finish a heist for it to be removed from the pool, failing will ensure that the heist is unplayable until the next cycle begins.
