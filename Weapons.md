@@ -1,5 +1,8 @@
 All weapons have been reworked around the enemy changes, and their stats now fall into more clean categories. There are a lot of changes here, so we'll start with the most general changes:
 
+# Accuracy
+Weapon accuracy has been made worse across the board to reduce the laserness that PAYDAY 2 weapons normally have. Additionally the accuracy is now more heavily affected by stance modifiers - moving doubles your bullet spread, while crouching halves it. Aiming down sights decreases spread by a further **50%** while stationary, or **25%** while moving.
+
 # Movement Speed
 All weapon categories have a movement speed penalty, with the bigger weapons having bigger penalties. Melee is not affected by this.
 
