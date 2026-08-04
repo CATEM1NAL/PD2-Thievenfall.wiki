@@ -1,1 +1,1 @@
-**[Latest Release](https://github.com/CATEM1NAL/PD2-Criminal-Dusk/releases/latest)** • **[My Other Projects](https://ema.stupidcat.uk/)**
+**[Latest Release](https://github.com/CATEM1NAL/PD2-Criminal-Dusk/releases/latest)** • **[Other Projects](https://ema.stupidcat.uk/)**
