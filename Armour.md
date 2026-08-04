@@ -1,5 +1,5 @@
 # Dodge
-Reworked. Instead of being RNG where your dodge value is the chance you succeed, dodge is now deterministic - when you get shot, your current dodge value is added to the dodge stack. When the dodge stack goes over **100**, it removes **100** from the stack and you successfully dodge. For each successful dodge you gain a stack of **entropy**, reducing your next dodge value by **10%**. Entropy resets upon taking damage.
+Reworked. Instead of being RNG where your dodge value is the chance you succeed, dodge is now deterministic - when you get shot, your current dodge value is added to a stack. When the dodge stack goes over **100**, it removes **100** from the stack and you successfully dodge. For each successful dodge you gain a stack of **entropy**, reducing your next dodge value by **10%**. Entropy resets upon taking damage.
 
 Example:
 - You have **50** dodge.
