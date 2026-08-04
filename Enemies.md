@@ -9,3 +9,6 @@ Enemy health has been completely rebalanced to make it easier to approximate bre
 The base headshot multiplier is **2x**, so the main one-shot breakpoints are **50**, **100**, and **150**. The **Helmet Popping** skill increases the headshot multiplier to **2.5x** at level 1 and **3x** at level 2. The two exceptions to this are **cloakers** who have a **6x** headshot multiplier (one shot from **50+** damage), and **dozers** who have a **15x** headshot multiplier (one shot from **200+** damage).
 
 These values _do not_ change across difficulties.
+
+# Captain Winters
+Heavily reworked. Winters will only try to spawn once at the start of an assault, and will spawn around 20-30 seconds after the assault begins. Instead of giving all cops a defence buff, he drastically increases the spawn cap and spawn rate of enemies. Leaving him alive is entirely viable but very quickly descends into chaos. Additionally, Winters himself can be killed - he has a lot of health and killing him is often incredibly dangerous, but if you manage to kill him he will be gone for the rest of the campaign. In the post-game Winters is allowed to spawn again at the start of every cycle.
