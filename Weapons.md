@@ -1,5 +1,15 @@
 All weapons have been reworked around the enemy changes, and their stats now fall into more clean categories. There are a lot of changes here, so we'll start with the most general changes:
 
+# Friendly Fire
+All weapons deal friendly fire damage to other players by default. This scales with difficulty:
+- **Normal**: 10%.
+- **Hard**: 20%.
+- **Very Hard**: 30%.
+- **OVERKILL**: 40%.
+- **Mayhem**: 50%.
+- **Death Wish**: 75%.
+- **Death Sentence**: 100%.
+
 # Movement Speed
 All weapon categories have a movement speed penalty, with the bigger weapons having bigger penalties. Melee is not affected by this.
 
