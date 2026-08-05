@@ -1,4 +1,4 @@
-Deployables in _Criminal Dusk_ have been changed quite substantially, with asset/preplanning deployables now being the only way to get a fully upgraded deployable.
+Deployables in _Thievenfall_ have been changed quite substantially, with asset/preplanning deployables now being the only way to get a fully upgraded deployable.
 
 # Doctor Bags (Mastermind)
 Doctor bags now start with **1** charge until you level the **Blood Bank** skill. This increases the max charges to **2** and then **3**. The **Field Surgeon** skill allows you to carry up to **3** doctor bags, for a total of **9** charges.
