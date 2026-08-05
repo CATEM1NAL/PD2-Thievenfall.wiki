@@ -19,6 +19,9 @@ Trip mines no longer come with the sensor mode, and shaped charges are no longer
 # Sentry Guns (Technician)
 No longer consumes ammo to place. Silent sentries have been removed from the game.
 
+# ECM Jammers (Ghost)
+Can't jam cameras or use feedback by default, these features now require skills.
+
 # Armor Bag
 Removed from the game.
 
