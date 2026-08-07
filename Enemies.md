@@ -1,3 +1,4 @@
+# Health
 Enemy health has been completely rebalanced to make it easier to approximate breakpoints:
 - Unarmoured enemies (guards, gangsters, etc) have **50** health.
 - Light SWAT, marshal marksmen, and shields have **100** health.
@@ -18,3 +19,6 @@ Cloakers will now cuff players instead of down them. This makes Inspire less eff
 
 # Captain Winters
 Heavily reworked. Winters will only try to spawn once at the start of an assault, and will spawn around 20-30 seconds after the assault begins. Instead of giving all cops a defence buff, he drastically increases the spawn cap and spawn rate of enemies. Leaving him alive is entirely viable but very quickly descends into chaos. Additionally, Winters himself can be killed - he has a lot of health and killing him is often incredibly dangerous, but if you manage to kill him he will be gone for the rest of the campaign. In the post-game Winters is allowed to spawn again at the start of every cycle.
+
+# Domination
+Dominating cops is now closer to PAYDAY: The Heist in function. By default you can only dominate cops outside of assaults, and you can only take one hostage per player not in custody. With the Dominator skill (Outcast) you can take hostages during assaults again.
