@@ -1,6 +1,6 @@
 Most heists haven't received any major changes outside of a few global changes to how the game works. The biggest of these is the removal of stealth from most heists in the game - after masking up the heist will automatically go loud after a few seconds. You can tell which heists allow stealth, as they will have the usual "stealth is an option" message at the bottom of the briefing. Forced loud heists will not have this. If your HUD supports the "mask up" prompt while unmasked, it will also tell you whether masking up will go loud or not.
 
-A select few heists that force you to start masked up in vanilla have had their spawns changed to start unmasked instead. These are **Train Heist**, **The Diamond**, **Bomb: Dockyard**, **Yacht Heist**, **Diamond Heist**, **Border Crossing**, **Breakfast in Tijuana**, **Buluc's Mansion** and **Lost in Transit**.
+A select few heists that force you to start masked up in vanilla have had their spawns changed to start unmasked instead. These are **Train Heist**, **The Diamond**, **Bomb: Dockyard**, **Murky Station**, **Yacht Heist**, **Diamond Heist**, **Border Crossing**, **Breakfast in Tijuana**, **Buluc's Mansion** and **Lost in Transit**.
 
 Every heist has had a new default outfit set, though a lot of heists have their default outfit set to the default suit. This won't be visually apparent unless you have a mod that forces default outfits to be equipped, as custom suits will still take priority over them.
 
@@ -38,6 +38,19 @@ The heists will alternate between the Silk Road (Mexico) heists and the City of 
 After completing Crude Awakening the final heist is White House, and then the campaign is over.
 
 # Post-Game
-Once the campaign has been completed, the game will allow you to keep playing. All heists are played on Death Sentence and are randomly chosen - once a heist has been played, it will be removed from the heist pool until all the other heists have also been played. You do not need to finish a heist for it to be removed from the pool. Failing will ensure that the heist is unplayable until the next cycle begins.
+Once the campaign has been completed you enter the post-game. In this state the game will pick heists at random to create randomly generated campaigns. These campaigns have some unique rules:
+- The tutorial heists cannot be chosen.
+- Event heists can be chosen.
+- Killing Hector removes his heists from the pool, but adds **Cook Off** to the pool.
+- Once a heist is chosen it cannot appear again until the next campaign.
+- There are four mini-campaigns that can occur throughout the campaign:
+  1. **Free Hoxton**: Requires you to complete **Hotline Miami day 1**, **Hotline Miami day 2**, **Hoxton Breakout day 1**, **Hoxton Breakout day 2**, and **Hoxton Revenge**.
+  2. **Silk Road**: Requires you to complete **Border Crossing**, **San Martin Bank**, **Breakfast in Tijuana**, and **Buluc's Mansion**.
+  3. **City of Gold**: Requires you to complete **Dragon Heist**, **Ukrainian Prisoner**, **Black Cat**, and **Mountain Master**.
+  4. **Texas Heat**: Requires you to complete **Midland Ranch**, **Lost in Transit**, **Hostile Takeover**, and **Crude Awakening**.
+
+  You will always be presented with these heists in this specific order, and failing one of the heists locks you out of the rest of the chain.
+- Playing **Reservoir Dogs** results in Bain being captured. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing Hell's Island means Bain never gets freed and you can only play Locke heists.
+- When all valid heists have been played, White House will be selected as the final heist. After playing White House a new campaign will start.
 
 If Professional Mode is enabled and you fail a heist your progress will still be reset, and you will need to play the entire campaign again.
