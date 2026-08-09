@@ -50,7 +50,15 @@ Once the campaign has been completed you enter the post-game. In this state the 
   4. **Texas Heat**: Requires you to complete **Midland Ranch**, **Lost in Transit**, **Hostile Takeover**, and **Crude Awakening**.
 
   You will always be presented with these heists in this specific order, and failing one of the heists locks you out of the rest of the chain.
-- Playing **Reservoir Dogs** results in Bain being captured. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing Hell's Island means Bain never gets freed and you can only play Locke heists.
+- Heists that are connected to each other (e.g. multi-day heists, **Murky Station** and **Boiling Point**, **Brooklyn 10-10** and **Yacht Heist**) work in the same way as the mini-campaigns. You will always get them in the correct order, and failing one will prevent the second heist from appearing.
+- Playing **Reservoir Dogs** results in **Bain** being captured. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing Hell's Island means Bain never gets freed and you can only play Locke heists.
+  - Freeing Bain also removes all Dentist heists from the pool, potentially locking you out of completing the Hoxton mini-campaign.
+  - It also removes the Point Break heists and Alaskan Deal from the pool.
+  - It *also* adds Border Crossing into the pool, granting access to the Silk Road campaign.
+- Playing **Dragon Heist** results in **Vlad** being captured. This locks you out of all Vlad heists until you complete **Ukrainian Prisoner**. Failing Ukrainian Prisoner means Vlad is dead.
+- Playing **San Martin Bank** results in **Vlad's brother-in-law** getting arrested. This locks you out of **White Xmas**, **Stealing Xmas**, and **Goat Sim day 2** until you complete **Breakfast in Tijuana**. Failing Breakfast in Tijuana means he stays in prison.
+- **Hoxton** and **Rust** are unplayable until you complete **Hoxton Breakout day 1** and **Biker Heist day 1**, respectively.
+  - San Martin Bank requires Rust to be unlocked.
 - When all valid heists have been played, White House will be selected as the final heist. After playing White House a new campaign will start.
 
 If Professional Mode is enabled and you fail a heist your progress will still be reset, and you will need to play the entire campaign again.
