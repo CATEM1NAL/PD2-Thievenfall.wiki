@@ -10,7 +10,7 @@ All perks are available. 800-pound Gorilla's healing has been changed to a flat 
 All perks except immunity on armour break are included.
 
 # Rogue
-All perks are included. AP bullets were buffed to **50%** and moved to the **Outcast** page.
+All perks are included. AP bullets were buffed to **50%**.
 
 # Hitman
 All perks are included. Tooth & Claw's guaranteed armour regen was nerfed due to it being totally fucking busted (seriously, try running this with an armour build in vanilla).
