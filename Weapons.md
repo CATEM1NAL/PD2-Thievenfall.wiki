@@ -21,3 +21,6 @@ Weapon Butt has been removed from the weapon list because there is a new keybind
 At first glance shotguns may appear to be nerfed and their damage may seem strange, but this is because shotguns now deal per-pellet damage. The primary difference between the shotguns is how many pellets they fire, with faster firing shotguns having both lower accuracy and generally firing less pellets while the slower shotguns will have higher accuracy and fire more pellets. Double barrels fire the most pellets and have the highest accuracy, at the cost of mag capacity.
 
 Each ammo type also changes how many pellets the weapon fires, with **000 Buckshot** dropping the pellets down to **6** and **Flechette** bumping it up to **12**. **Tombstone Slug** has been turned into a weak slug, being able to penetrate body armour but not shields/walls.
+
+# Throwables
+Grenades have been changed to work on a cooldown instead of being limited capacity. This means you're more incentivised to actually use them and makes them more of a competitive option compared to the consumables. Thrown weapons (throwing knives, javelins, etc) are unchanged.
