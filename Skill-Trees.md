@@ -20,7 +20,8 @@ Due to grenades being on a cooldown, the grenade on ammo pickup effect has been 
 # Ghost
 ECM skills now affect the pocket ECM. The pocket ECM can't block pagers and cameras by default, and now requires skills to do so.
 
-# Convict (previously Fugitive)
+# Convict
+Renamed from Fugitive because Fugitive makes no fucking sense (they're all fugitives).
 Gunslinger tree was completely replaced with a tree that upgrades consumables.
 
 **Feign Death** was buffed to **50%**/**100%** and swapped places with **Messiah**. The Revenant tree also gained a new skill that increases bleedout time, a la PDTH.
