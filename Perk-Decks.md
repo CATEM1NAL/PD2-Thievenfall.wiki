@@ -51,6 +51,8 @@ Removed from the game.
 # Kingpin
 Injector unlocks at level 80, but the base effect has been nerfed from **75%** healing to **25%** healing. All other perks are included, and a new skill has been added that increases the healing effect up to **50%**/**75%** for a point investment.
 
+The injector has been changed to *not* require the Scarface Character Pack, as it would otherwise be inaccessible to any players that bought the game after 2020.
+
 # Sicario
 Smoke bomb unlocks at level 40. All other perks were removed.
 
