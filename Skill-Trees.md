@@ -22,6 +22,7 @@ ECM skills now affect the pocket ECM. The pocket ECM can't block pagers and came
 
 # Convict
 Renamed from Fugitive because Fugitive makes no fucking sense (they're all fugitives).
+
 Gunslinger tree was completely replaced with a tree that upgrades consumables.
 
 **Feign Death** was buffed to **50%**/**100%** and swapped places with **Messiah**. The Revenant tree also gained a new skill that increases bleedout time, a la PDTH.
