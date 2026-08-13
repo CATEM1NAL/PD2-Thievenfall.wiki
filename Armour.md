@@ -22,13 +22,13 @@ This system allows dodge to be predictable and scales down higher dodge values s
 Deleted from the game to give some breathing room to the rest of the armours.
 
 # Lightweight Ballistic Vest
-The new default armour, functions like **Two-Piece Suit** with **0** dodge. Recovery speed is **1** second.
+The new default armour, functions like **Two-Piece Suit** with **0** dodge. Recovery speed is **1** second (0.5s + suppression).
 
 # Ballistic Vest
-Serves a similar role to vanilla LBV, offering **40** armour with **-10** dodge. Recovery speed is **2** seconds.
+Serves a similar role to vanilla LBV, offering **40** armour with **-10** dodge. Recovery speed is **2** seconds (1.5s + suppression).
 
 # Heavy Ballistic Vest
-Gives **60** armour with **-20** dodge, being the absolute best of the ballistic vests when combined with armour skills at the cost of **3** seconds of recovery.
+Gives **60** armour with **-20** dodge, being the absolute best of the ballistic vests when combined with armour skills at the cost of **3** seconds of recovery (2.5s + suppression).
 
 # Flak Jacket
 Not much different from vanilla with **80** armour and **-35** dodge, the standout feature of the new Flak is its fixed **4.5** second recovery, unaffected by suppression. As long as you don't take damage, the recovery time will not be extended.
