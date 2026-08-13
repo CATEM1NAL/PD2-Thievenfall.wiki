@@ -63,4 +63,4 @@ Once the campaign has been completed you enter the post-game. In this state the 
 - Heists that are connected to each other (e.g. multi-day heists, **Murky Station** and **Boiling Point**, **Brooklyn 10-10** and **Yacht Heist**) work in the same way as the mini-campaigns. You will always get them in the correct order, and failing one will prevent the second heist from appearing.
 - When all valid heists have been played, White House will be selected as the final heist. After playing White House a new campaign will start.
 
-If Professional Mode is enabled and you fail a heist your progress will still be reset, and you will need to play the entire campaign again.
+When Professional Mode is enabled you skip the base campaign and go straight into the post-game. Failing a heist in Professional Mode will cause the campaign to reset, you will *not* be able to keep playing.
