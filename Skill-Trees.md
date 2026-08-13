@@ -17,7 +17,10 @@ Due to grenades being on a cooldown, the grenade on ammo pickup effect has been 
 
 **Lock n' Load** has been reworked - it now requires **3** kills instead of **2** kills and is based on how many bullets are currently in your mag, rather than your total mag size. This means it applies to every full-auto weapon and the reload speed encourages emptying your mag rather than using small mag weapons (though weapons with small mags will be able to benefit from the max reload speed more!). Having more than **30** bullets in your mag when you reload results in no speed increase.
 
-# Fugitive
+# Ghost
+ECM skills now affect the pocket ECM. The pocket ECM can't block pagers and cameras by default, and now requires skills to do so.
+
+# Convict (previously Fugitive)
 Gunslinger tree was completely replaced with a tree that upgrades consumables.
 
 **Feign Death** was buffed to **50%**/**100%** and swapped places with **Messiah**. The Revenant tree also gained a new skill that increases bleedout time, a la PDTH.
