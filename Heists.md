@@ -41,7 +41,7 @@ After completing Crude Awakening the final heist is White House, and then the ca
 Once the campaign has been completed you enter the post-game. In this state the game will pick heists at random to create randomly generated campaigns. These campaigns have some unique rules:
 - The tutorial heists cannot be chosen.
 - Event heists can be chosen.
-- Once a heist is chosen it cannot appear again until the next campaign.
+- Once a heist has been played it cannot appear again until the next campaign.
 - **Rust** is unplayable until you complete **Biker Heist day 1**.
 - Playing **Alaskan Deal** removes all **Locke** heists from the pool.
 - Playing **Reservoir Dogs** results in **Bain** being captured and Locke takes over. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing Hell's Island means Bain never gets freed and you can only play Locke heists.
