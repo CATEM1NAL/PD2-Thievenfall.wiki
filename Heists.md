@@ -19,7 +19,7 @@ During this section of the campaign, the difficulty names are replaced with PDTH
 ## Crash Course
 Heists 6 to 8 are the tutorials. Primarily because I thought this would be funny, and partly because even Dallas in these tutorials is incredulous at Bain forcing him to learn the ropes, so canonically this DOES happen. The second day of the loud tutorial is not included as it requires you to dominate a cop, something that you might not be able to do.
 
-During this section of the campaign, failing does not move you backwards (Professional Mode will still reset you though).
+During this section of the campaign, failing does not move you backwards.
 
 ## Meeting Vlad
 Heists 9 to 13 are Vlad's early heists, with Harvest & Trustee in the middle to break it up. These heists are canonically the first thing the gang ever did in D.C., with Four Stores' intro lines even saying that it is *the* very first heist.
