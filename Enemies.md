@@ -14,8 +14,12 @@ These values _do not_ change across difficulties.
 # Tasers
 Tasers will knock out players faster on higher difficulties, but you no longer lose health when being revived after this happens.
 
+Any weapon with a base damage of at least 100 will trigger the Bodhi headshot effect.
+
 # Cloakers
 Cloakers will now cuff players instead of down them. This makes Inspire less effective but makes players kicked by cloakers much safer to revive, as the uncuff interaction is significantly faster (or you can just wait out the timer and not worry about them at all). Bots will still go down to cloakers and require saving.
+
+Any bladed melee weapon with a sideways slashing animation will trigger the Jiro gibbing effects.
 
 # Captain Winters
 Heavily reworked. Winters will only try to spawn once at the start of an assault, and will spawn around 20-30 seconds after the assault begins. Instead of giving all cops a defence buff, he drastically increases the spawn cap and spawn rate of enemies. Leaving him alive is entirely viable but very quickly descends into chaos. Additionally, Winters himself can be killed - he has a lot of health and killing him is often incredibly dangerous, but if you manage to kill him he will be gone for the rest of the campaign.
