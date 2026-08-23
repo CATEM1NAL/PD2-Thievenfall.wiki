@@ -37,4 +37,4 @@ Not much different from vanilla with **80** armour and **-35** dodge, the stando
 Renamed to **Tactical Vest**. Grants **100** armour and **-50** dodge with a fixed **6** second recovery time, unaffected by suppression.
 
 # Improved Combined Tactical Vest
-Renamed to **Advanced Tactical Vest**. Requires **Iron Man** from tier 2 of Enforcer's **Tank** tree, and grants **120** armour with **-100** dodge and a fixed **7.5** second recovery time. Making the most of this armour requires combination with other skills.
+Renamed to **Advanced Tactical Vest**. Requires **Iron Man** and grants **120** armour with **-100** dodge and a fixed **7.5** second recovery time. Making the most of this armour requires combination with other skills.
