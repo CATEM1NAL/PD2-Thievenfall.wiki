@@ -5,7 +5,7 @@ Casing mode has been expanded to allow interactions while unmasked. This change 
 
 Picking up bags will force you to mask up, and some objectives will require you to crouch, tie up/kill a civ, or break something - these cannot be done unmasked.
 
-Four Stores is the only heist that can be consistently done unmasked. Ukrainian Job is theoretically possible, but requires the correct safe to not be TITAN and to not spawn in the camera room.
+Four Stores is the only heist that can be consistently done unmasked. Ukrainian Job is technically possible during the main campaign, but impossible in the post-game.
 
 # Security Cameras
 Cameras now rotate! The speed of rotation is randomised, so some cameras may rotate very slowly while others may rotate very quickly. They will always stop and wait for **5** seconds after fully rotating before they start rotating again.
