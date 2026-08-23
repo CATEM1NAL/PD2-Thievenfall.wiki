@@ -39,6 +39,7 @@ After completing Crude Awakening the final heist is White House, and then the ca
 
 # Post-Game
 Once the campaign has been completed you enter the post-game. In this state the game will pick heists at random to create randomly generated campaigns. These campaigns have some unique rules:
+- All heists are played on Death Sentence.
 - The tutorial heists cannot be chosen.
 - Event heists can be chosen.
 - Once a heist has been played it cannot appear again until the next campaign.
