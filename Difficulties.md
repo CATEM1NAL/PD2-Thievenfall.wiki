@@ -1,5 +1,9 @@
 Enemy health and damage have been standardised across all difficulties. For more info on this, refer to the "[Enemies](https://github.com/CATEM1NAL/PD2-Criminal-Dusk/wiki/Enemies)" page.
 
+The difficulty starts on normal and increases as you progress through the main campaign, eventually capping at Death Wish. Post-game campaigns are exclusively played on Death Sentence.
+
+After every assault the difficulty will dynamically adjust mid-heist, making it dangerous to stick around for too long. This mid-heist scaling also caps at Death Wish and does not affect heist payouts.
+
 # Normal
 Only shields and snipers will spawn.  
 Flashbangs take **5** seconds to detonate.  
