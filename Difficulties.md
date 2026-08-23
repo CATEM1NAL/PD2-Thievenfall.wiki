@@ -55,7 +55,7 @@ Cloakers will drop a smoke grenade or a molotov when kicking a player.
 Flashbangs take **3** seconds to detonate.  
 Uncuff timer is **30** seconds.  
 Friendly fire deals **50%** damage.  
-Grace period on armour break lasts **0.5** seconds.  
+Grace period on armour break/revive lasts **0.5** seconds.  
 Players are revived with between **60%** and **20%** health.  
 EXP gain is **3x**. Money gain is **12x**.
 
