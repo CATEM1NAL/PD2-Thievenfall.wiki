@@ -7,9 +7,9 @@ Every heist has had a new default outfit set, though a lot of heists have their 
 # Campaign
 Instead of being able to choose which heists you want to play, the game is structured with a linear campaign. Each player saves their own campaign progress individually.
 
-As part of the campaign setup, downs are now persistent - if you finish a heist with 1 down left, you start the next heist with 1 down. If you finish a heist in custody, you start the next heist in custody. Failing a heist moves you backwards one heist and resets your downs, while finishing a heist moves you forward. If the "Professional Mode" option is enabled in the mod options, then failure instead causes you to lose *all* campaign progress and you must start again.
+As part of the campaign setup, downs are now persistent - if you finish a heist with 1 down left, you start the next heist with 1 down. If you finish a heist in custody, you start the next heist in custody. Failing a heist moves you backwards one heist and resets your downs, while finishing a heist moves you forward.
 
-While not necessary for playing the game and not explained anywhere, the campaign itself is internally divided into "chapters":
+The campaign is structurally divided into "chapters":
 
 ## PAYDAY: The Heist
 The first five heists are **First World Bank**, **Panic Room**, **Counterfeit**, **Undercover**, and **No Mercy**. The versions of these heists in PAYDAY 2 don't really have any ties to PAYDAY 2's story, so they can conceivably be recreations of the PDTH heists. The heist order is representative of the order found in PDTH's menu.
