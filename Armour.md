@@ -10,7 +10,7 @@ Example:
 - Fifth shot: **+50** is added to the dodge stack (**145** total). You dodge, gain a stack of entropy, and the dodge stack is reduced by **100** (**45** total).
 - Sixth shot: Dodge is reduced again, so **+45** (**90** total). You take damage and entropy resets.
 
-This system allows dodge to be predictable and scales down higher dodge values so you don't become invincible. As a quick example for how entropy scales, with **90** dodge the initial shots taken go like this:
+This system guarantees that dodge will be useful and scales down higher dodge values so you don't become invincible. As a quick example for how entropy scales, with **90** dodge the initial shots taken go like this:
 
 1. **+90**, **90** on stack. Take damage.
 2. **+90**, **180** on stack. Dodge and gain entropy (**1** total), stack reduced to **80**.
