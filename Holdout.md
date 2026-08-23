@@ -1,0 +1,1 @@
+The weekly holdout is accessible from the lobby, and has been rescaled. Instead of enemy health/damage increasing with each wave, the base difficulty increases - the holdout starts on Normal and increases to Hard on the second wave, Very Hard on the third wave, and then increases again on waves 5, 7, and 9 (capping at Death Wish).
