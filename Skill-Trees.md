@@ -1,6 +1,6 @@
 The skill system has been hugely reworked, with perk decks being removed and added to the regular skill trees. Skill points now cap at **21** with an additional skill point being granted every **13** infamies, up to infamy 52 (**4** extra skill points). The skill trees have been completely opened up, no longer requiring skill points to access any tier - all tiers are available immediately, and the cost of the skill matches the tier it's in.
 
-Most skills have been split into the individual upgrades, meaning there are a lot of skills that only have a single level (and some skills have more than two levels!). Other skills have had their effects merged into one skill, where it made sense to do so.
+Most skills have been split into their individual upgrades, meaning there are a lot of skills that only have a single level (and some skills have more than two levels!). Other skills have had their effects merged into one skill, where it made sense to do so.
 
 Generally speaking, passive health regen/armour recovery skills have been removed from the game. That means no **Hostage Taker**, no **Bullseye**, no **Grinder**, and no **Lust For Life**. The remaining healing skills are now all flat healing and have been nerfed to not be the centrepiece of a build.
 
