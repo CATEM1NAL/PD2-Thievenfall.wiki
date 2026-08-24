@@ -47,7 +47,7 @@ Once the campaign has been completed you enter the post-game. In this state the 
 - Playing **Alaskan Deal** removes all **Locke** heists from the pool.
 - Playing **Reservoir Dogs** results in **Bain** being captured and Locke takes over. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing Hell's Island means Bain never gets freed and you can only play Locke heists.
   - Rescuing Bain removes all **Dentist** heists, **Alaskan Deal**, and the **Point Break** heists from the pool.
-- There are four mini-campaigns that can occur throughout the campaign:
+- There are five mini-campaigns that can occur throughout the campaign:
   1. **Free Hoxton**: Requires you to complete **Hotline Miami day 1**, **Hotline Miami day 2**, **Hoxton Breakout day 1**, **Hoxton Breakout day 2**, and **Hoxton Revenge**.
      - **Hoxton** is unplayable until **Hoxton Breakout day 1** has been completed.
      - Killing **Hector** removes his heists from the pool, but adds **Cook Off** to the pool.
@@ -62,6 +62,8 @@ Once the campaign has been completed you enter the post-game. In this state the 
 
   You will always be presented with these heists in this specific order, and failing one of the heists locks you out of the rest of the chain.
 - Heists that are connected to each other (e.g. multi-day heists, **Murky Station** and **Boiling Point**, **Brooklyn 10-10** and **Yacht Heist**) work in the same way as the mini-campaigns. You will always get them in the correct order, and failing one will prevent the second heist from appearing.
+- **Golden Grin** is added to the pool after completing the other five Dentist heists. There's no fixed order for this (other than the Free Hoxton heists).
+  - Failing any Dentist heist will remove all of them from the pool.
 - When all valid heists have been played, White House will be selected as the final heist. After playing White House a new campaign will start.
 
 When Professional Mode is enabled you skip the base campaign and go straight into the post-game. Failing a heist in Professional Mode will cause the campaign to reset, you will *not* be able to keep playing.
