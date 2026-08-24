@@ -1,6 +1,6 @@
 The infamy rewards that normally get given from infamy 1-100 have been condensed into 52 infamy levels, with each 13th infamy level granting an additional skill point (4 extra points total). The rewards for each infamy level can be found below.
 
-Every infamy now costs **$200,000,000** offshore.
+Every infamy now costs **$200,000,000** offshore and burns all your spending cash, not just the first five.
 
 # ♠
 1. **Infamy Leather** suit, **Blood Sunset** weapon colour, **Infamous** join stinger, **End of the Line** join stinger, doubled infamous item drop rate, 5% more XP.
