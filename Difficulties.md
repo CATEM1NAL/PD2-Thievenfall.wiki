@@ -1,8 +1,6 @@
 Enemy health and damage have been standardised across all difficulties. For more info on this, refer to the "[Enemies](https://github.com/CATEM1NAL/PD2-Criminal-Dusk/wiki/Enemies)" page.
 
-The difficulty starts on Normal and increases as you progress through the main campaign, eventually capping at Death Wish. Post-game campaigns are exclusively played on Death Sentence.
-
-After every assault the difficulty will increase until it hits Death Wish.
+The difficulty starts on Normal and increases as you progress through the main campaign, eventually capping at Death Wish. Post-game campaigns are exclusively played on Death Sentence. Additionally the difficulty will increase after every assault in the main campaign, making it dangerous to stick around for too long in the early game.
 
 # Normal
 Only shields and snipers will spawn.  
