@@ -1,4 +1,4 @@
-The skill system has been hugely reworked, with perk decks being removed and added to the regular skill trees. Skill points now cap at **21** with an additional skill point being granted every **4** infamies, up to infamy 52 (**13** extra skill points). The skill trees have been completely opened up, no longer requiring skill points to access any tier - all tiers are available immediately, and the cost of the skill matches the tier it's in.
+The skill system has been hugely reworked, with perk decks being removed and added to the regular skill trees. Skill points now cap at **21** with an additional skill point being granted every **13** infamies, up to infamy 52 (**4** extra skill points). The skill trees have been completely opened up, no longer requiring skill points to access any tier - all tiers are available immediately, and the cost of the skill matches the tier it's in.
 
 Every skill in the game has been split into the parts that make it up, meaning there are a lot of skills that only have a single level (and some skills have more than two levels!).
 
