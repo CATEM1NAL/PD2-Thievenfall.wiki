@@ -17,7 +17,7 @@ The first five heists are **First World Bank**, **Panic Room**, **Counterfeit**,
 During this section of the campaign, the difficulty names are replaced with PDTH equivalents. Each heist goes up in difficulty and failing one skips the rest of this chapter.
 
 ## Crash Course
-Heists 6 to 8 are the tutorials. Primarily because I thought this would be funny, and partly because even Dallas in these tutorials is incredulous at Bain forcing him to learn the ropes, so canonically this DOES happen. The second day of the loud tutorial is not included as it requires you to dominate a cop, something that you might not be able to do.
+Heists 6 to 8 are the tutorials. Primarily because I thought this would be funny, and partly because even Dallas in these tutorials is incredulous at Bain forcing him to learn the ropes, so canonically this DOES happen.
 
 During this section of the campaign, failing does not move you backwards.
 
