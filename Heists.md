@@ -7,7 +7,7 @@ Every heist has had a new default outfit set, though a lot of heists have their 
 # Campaign
 Instead of being able to choose which heists you want to play, the game is structured with a linear campaign. Each player saves their own campaign progress individually.
 
-As part of the campaign setup, downs are now persistent - if you finish a heist with 1 down left, you start the next heist with 1 down. If you finish a heist in custody, you start the next heist in custody. Failing a heist moves you backwards one heist and resets your downs, while finishing a heist moves you forward.
+As part of the campaign setup, down time is now persistent - if you finish a heist with 5 seconds left, you start the next heist with 5 seconds of down time. If you finish a heist in custody, you start the next heist in custody. Failing a heist moves you backwards one heist and resets your down time, while finishing a heist moves you forward.
 
 The campaign is structurally divided into "chapters":
 
