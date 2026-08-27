@@ -63,6 +63,8 @@ Once the campaign has been completed you enter the post-game. In this state the 
   - Failing any Dentist heist will remove all of them from the pool.
 - When all valid heists have been played, White House will be selected as the final heist. After playing White House a new campaign will start.
 
-It's worth noting that you need to own a DLC heist for it to be added to the pool. For the best possible experience, it's recommended to own all the heists. For mini-campaigns this can cause issues - for example, if you own Buluc's Mansion and San Martin but don't own Border Crossing or Breakfast in Tijuana, you will not be able to play *any* of the heists (as starting the chain requires Border Crossing, and progressing past San Martin requires Breakfast in Tijuana). This also applies to licensed content, with the one exception being Reservoir Dogs (as it's required to progress a campaign into the end-game state).
+It's worth noting that you need to own a DLC heist for it to be added to the pool. For the best possible experience, it's recommended to own all the heists. For mini-campaigns this can cause issues - for example, if you own Buluc's Mansion and San Martin but don't own Border Crossing or Breakfast in Tijuana, you will not be able to play *any* of the heists (as starting the chain requires Border Crossing, and progressing past San Martin requires Breakfast in Tijuana).
+
+Reservoir Dogs, Murky Station, and Boiling Point will always be accessible even if you bought the game after 2024. These heists were always free anyway and it's unfair for you to be locked out simply because you didn't buy the game slightly earlier.
 
 When Professional Mode is enabled you skip the base campaign and go straight into the post-game. Failing a heist in Professional Mode will cause the campaign to reset, you will *not* be able to keep playing.
