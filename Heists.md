@@ -36,7 +36,6 @@ After completing Crude Awakening the final heist is White House, and then the ca
 
 # Post-Game
 Once the campaign has been completed you enter the post-game. In this state the game will present you with 3 random heists to pick from, creating randomly generated campaigns. These campaigns have some unique rules:
-- DLC heists that you don't own cannot be chosen.
 - All heists are played on Death Sentence.
 - The tutorial heists cannot be chosen.
 - Event heists can be chosen.
@@ -63,5 +62,7 @@ Once the campaign has been completed you enter the post-game. In this state the 
 - **Golden Grin** is added to the pool after completing the other five Dentist heists. There's no fixed order for this (other than the Free Hoxton heists).
   - Failing any Dentist heist will remove all of them from the pool.
 - When all valid heists have been played, White House will be selected as the final heist. After playing White House a new campaign will start.
+
+It's worth noting that you need to own a DLC heist for it to be added to the pool. For the best possible experience, it's recommended to own all the heists. For mini-campaigns this can cause issues - for example, if you own Buluc's Mansion and San Martin but don't own Border Crossing or Breakfast in Tijuana, you will not be able to play *any* of the heists (as starting the chain requires Border Crossing, and progressing past San Martin requires Breakfast in Tijuana).
 
 When Professional Mode is enabled you skip the base campaign and go straight into the post-game. Failing a heist in Professional Mode will cause the campaign to reset, you will *not* be able to keep playing.
