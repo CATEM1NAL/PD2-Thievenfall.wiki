@@ -62,6 +62,8 @@ Once the campaign has been completed you enter the post-game. In this state the 
 - **Golden Grin** is added to the pool after completing the other five Dentist heists. There's no fixed order for this (other than the Free Hoxton heists).
   - Failing any Dentist heist will remove all of them from the pool.
 - When all valid heists have been played, White House will be selected as the final heist. After playing White House a new campaign will start.
+  - White House's payout scales with how many heists were played in the current campaign. Play more heists for a higher payout!
+  - The Secret is completable, if you're able to meet all the requirements for it.
 
 It's worth noting that you need to own a DLC heist for it to be added to the pool. For mini-campaigns this can cause issues - for example, if you own Buluc's Mansion and San Martin but don't own Border Crossing or Breakfast in Tijuana, you will not be able to play *any* of the heists (as starting the chain requires Border Crossing, and progressing past San Martin requires Breakfast in Tijuana). For the best possible experience, it's recommended to own all the heists.
 
