@@ -5,7 +5,7 @@ A select few heists that force you to start masked up in vanilla have had their 
 Every heist has had a new default outfit set, though a lot of heists have their default outfit set to the default suit. This won't be visually apparent unless you have a mod that forces default outfits to be equipped, as custom suits will still take priority over them.
 
 # Campaign
-Instead of being able to choose which heists you want to play, the game is structured with a linear campaign. Each player saves their own campaign progress individually.
+Instead of being able to choose which heists you want to play, the game is structured into a linear campaign. Each player saves their own campaign progress individually. If you don't own the DLC for the next heist, it will be skipped.
 
 As part of the campaign setup, down time is now persistent - if you finish a heist with 5 seconds left, you start the next heist with 5 seconds of down time. If you finish a heist in custody, you start the next heist in custody. Failing a heist moves you backwards one heist and resets your down time, while finishing a heist moves you forward.
 
@@ -38,7 +38,8 @@ The heists will alternate between the Silk Road (Mexico) heists and the City of 
 After completing Crude Awakening the final heist is White House, and then the campaign is over.
 
 # Post-Game
-Once the campaign has been completed you enter the post-game. In this state the game will pick heists at random to create randomly generated campaigns. These campaigns have some unique rules:
+Once the campaign has been completed you enter the post-game. In this state the game will present you with 3 random heists to pick from, creating randomly generated campaigns. These campaigns have some unique rules:
+- DLC heists that you don't own cannot be chosen.
 - All heists are played on Death Sentence.
 - The tutorial heists cannot be chosen.
 - Event heists can be chosen.
