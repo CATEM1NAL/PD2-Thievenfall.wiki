@@ -22,7 +22,7 @@ Cloakers will now cuff players instead of down them. This makes Inspire less eff
 Any bladed melee weapon with a sideways slashing animation will trigger the Jiro gibbing effects.
 
 # Captain Winters
-Heavily reworked. Winters will only try to spawn once at the start of an assault, and will spawn around 20-30 seconds after the assault begins. Instead of giving all cops a defence buff, he drastically increases the spawn cap and spawn rate of enemies. Leaving him alive is entirely viable but very quickly descends into chaos. Additionally, Winters himself can be killed - he has a lot of health and killing him is often incredibly dangerous, but if you manage to kill him he will be gone for the rest of the campaign.
+Reworked. Winters will only try to spawn once at the start of an assault, and will spawn around 20-30 seconds after the assault begins. Instead of giving all cops a defence buff, he drastically increases the spawn cap and spawn rate of enemies. Leaving him alive is entirely viable but very quickly descends into chaos. Additionally, Winters himself can be killed - he has a lot of health and killing him is often incredibly dangerous, but if you manage to kill him he will be gone for the rest of the campaign.
 
 # Domination
 Dominating cops is similar to PAYDAY: The Heist. By default you can only dominate cops outside of assaults, and you can only take one hostage per player not in custody. With the **Dominator** skill you can take hostages during assaults again. Converted cops do not count towards the max dominated cops.
