@@ -41,7 +41,7 @@ Once the campaign has been completed you enter the post-game. In this state the 
 - Heists that you don't play are skipped and also cannot appear again.
 - **Rust** is unplayable until you complete **Biker Heist day 1**.
 - Playing **Alaskan Deal** removes all **Locke** heists from the pool.
-- If Reservoir Dogs is generated then all other heists are disabled until you play it. Playing **Reservoir Dogs** results in **Bain** being captured and Locke takes over. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing Hell's Island (or skipping it) means Bain never gets freed and you can only play Locke heists.
+- If Reservoir Dogs is generated then all other heists are disabled until you play it. Playing **Reservoir Dogs** results in **Bain** being captured and Locke takes over. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing or skipping Hell's Island means Bain never gets freed and you can only play Locke heists.
   - Rescuing Bain removes all **Dentist** heists, **Alaskan Deal**, and the **Point Break** heists from the pool.
 - There are four mini-campaigns that can occur throughout the campaign:
   1. **Free Hoxton**: Requires you to complete **Hotline Miami day 1**, **Hotline Miami day 2**, **Hoxton Breakout day 1**, **Hoxton Breakout day 2**, and **Hoxton Revenge**.
@@ -51,9 +51,9 @@ Once the campaign has been completed you enter the post-game. In this state the 
   2. **Silk Road**: Requires you to complete **Border Crossing**, **San Martin Bank**, **Breakfast in Tijuana**, and **Buluc's Mansion**.
      - **Border Crossing** requires you to have played **Hell's Island**.
      - **San Martin Bank** requires **Rust** to be unlocked.
-     - Playing **San Martin Bank** results in **Vlad's brother-in-law** getting arrested. This locks you out of **White Xmas**, **Stealing Xmas**, and **Goat Sim day 2** until you complete **Breakfast in Tijuana**. Failing Breakfast in Tijuana means he stays in prison.
+     - Playing **San Martin Bank** results in **Vlad's brother-in-law** getting arrested. This locks you out of **White Xmas**, **Stealing Xmas**, and **Goat Sim day 2** until you complete **Breakfast in Tijuana**. Failing or skipping Breakfast in Tijuana means he stays in prison.
   3. **City of Gold**: Requires you to complete **Dragon Heist**, **Ukrainian Prisoner**, **Black Cat**, and **Mountain Master**.
-     - Playing **Dragon Heist** results in **Vlad** being captured. This locks you out of all Vlad heists until you complete **Ukrainian Prisoner**. Failing Ukrainian Prisoner means Vlad is dead.
+     - Playing **Dragon Heist** results in **Vlad** being captured. This locks you out of all Vlad heists until you complete **Ukrainian Prisoner**. Failing or skipping Ukrainian Prisoner means Vlad is dead.
   4. **Texas Heat**: Requires you to complete **Midland Ranch**, **Lost in Transit**, **Hostile Takeover**, and **Crude Awakening**.
 
   You will always be presented with these heists in this specific order, and failing one of the heists locks you out of the rest of the chain. The payout of each mini-campaign finale has been drastically increased to make completing one more rewarding.
