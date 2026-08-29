@@ -35,7 +35,7 @@ The heists will alternate between the Silk Road (Mexico) heists and the City of 
 After completing Crude Awakening the final heist is White House, and then the campaign is over.
 
 # Post-Game
-Once the campaign has been completed you enter the post-game. In this state the game will present you with random heists to pick from, creating randomly generated campaigns. These campaigns have some unique rules:
+Once the campaign has been completed you enter the post-game. In this state the game will present you with up to three random heists to pick from, creating randomly generated campaigns. These campaigns have some unique rules:
 - All heists are played on **Death Sentence**.
 - The tutorial heists cannot be chosen.
 - Event heists can be chosen.
