@@ -35,14 +35,15 @@ The heists will alternate between the Silk Road (Mexico) heists and the City of 
 After completing Crude Awakening the final heist is White House, and then the campaign is over.
 
 # Post-Game
-Once the campaign has been completed you enter the post-game. In this state the game will present you with 3 random heists to pick from, creating randomly generated campaigns. These campaigns have some unique rules:
+Once the campaign has been completed you enter the post-game. In this state the game will present you with random heists to pick from, creating randomly generated campaigns. These campaigns have some unique rules:
 - All heists are played on Death Sentence.
 - The tutorial heists cannot be chosen.
 - Event heists can be chosen.
 - Once a heist has been played it cannot appear again until the next campaign.
+- Heists that you don't play are skipped and also cannot appear again.
 - **Rust** is unplayable until you complete **Biker Heist day 1**.
 - Playing **Alaskan Deal** removes all **Locke** heists from the pool.
-- Playing **Reservoir Dogs** results in **Bain** being captured and Locke takes over. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing Hell's Island means Bain never gets freed and you can only play Locke heists.
+- If Reservoir Dogs is generated then you must play it to continue. Playing **Reservoir Dogs** results in **Bain** being captured and Locke takes over. This locks you out of all non-event Bain heists until you complete **Hell's Island**. Failing Hell's Island (or skipping it) means Bain never gets freed and you can only play Locke heists.
   - Rescuing Bain removes all **Dentist** heists, **Alaskan Deal**, and the **Point Break** heists from the pool.
 - There are four mini-campaigns that can occur throughout the campaign:
   1. **Free Hoxton**: Requires you to complete **Hotline Miami day 1**, **Hotline Miami day 2**, **Hoxton Breakout day 1**, **Hoxton Breakout day 2**, and **Hoxton Revenge**.
