@@ -37,8 +37,6 @@ After completing Crude Awakening the final heist is White House, and then the ca
 # Post-Game
 Once the campaign has been completed you enter the post-game. In this state the game will present you with up to three random heists to pick from, creating randomly generated campaigns. These campaigns have some unique rules:
 - All heists are played on **Death Sentence**.
-- The tutorial heists cannot be chosen.
-- Event heists can be chosen.
 - Once a heist has been played it cannot appear again until the next campaign.
 - Heists that you don't play are skipped and also cannot appear again.
 - **Rust** is unplayable until you complete **Biker Heist day 1**.
