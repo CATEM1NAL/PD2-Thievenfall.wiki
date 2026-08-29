@@ -59,6 +59,7 @@ Once the campaign has been completed you enter the post-game. In this state the 
   You will always be presented with these heists in this specific order, and failing one of the heists locks you out of the rest of the chain. The payout of each mini-campaign finale has been drastically increased to make completing one more rewarding.
 - Heists that are connected to each other (e.g. multi-day heists, **Murky Station** and **Boiling Point**, **Brooklyn 10-10** and **Yacht Heist**) work in the same way as the mini-campaigns. You will always get them in the correct order, and failing one will prevent the second heist from appearing.
 - **Golden Grin** is added to the pool after all five Dentist heists have been available to play. You must complete **Hotline Miami** and **Four Floors**, and cannot fail on any Dentist heist.
+  - As all Dentist heists are removed when Bain gets kidnapped, the requirements for playing this heist can be quite difficult to trigger!
 - When all valid heists have been played, **White House** will be selected as the final heist. After playing White House a new campaign will start.
   - White House's payout scales with how many heists were played in the current campaign. Play more heists for a higher payout!
   - The Secret is completable, if you're able to meet all the requirements for it.
