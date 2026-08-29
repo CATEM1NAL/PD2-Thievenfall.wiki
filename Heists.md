@@ -58,7 +58,7 @@ Once the campaign has been completed you enter the post-game. In this state the 
      - Playing **Dragon Heist** results in **Vlad** being captured. This locks you out of all Vlad heists until you complete **Ukrainian Prisoner**. Failing Ukrainian Prisoner means Vlad is dead.
   4. **Texas Heat**: Requires you to complete **Midland Ranch**, **Lost in Transit**, **Hostile Takeover**, and **Crude Awakening**.
 
-  You will always be presented with these heists in this specific order, and failing one of the heists locks you out of the rest of the chain.
+  You will always be presented with these heists in this specific order, and failing one of the heists locks you out of the rest of the chain. The payout of each mini-campaign finale has been drastically increased to make completing one more rewarding.
 - Heists that are connected to each other (e.g. multi-day heists, **Murky Station** and **Boiling Point**, **Brooklyn 10-10** and **Yacht Heist**) work in the same way as the mini-campaigns. You will always get them in the correct order, and failing one will prevent the second heist from appearing.
 - **Golden Grin** is added to the pool after completing the other five Dentist heists. There's no fixed order for this (other than the Free Hoxton heists).
   - Failing any Dentist heist will remove all of them from the pool.
