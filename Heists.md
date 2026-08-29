@@ -46,7 +46,7 @@ Once the campaign has been completed you enter the post-game. In this state the 
 - There are four mini-campaigns that can occur throughout the campaign:
   1. **Free Hoxton**: Requires you to complete **Hotline Miami day 1**, **Hotline Miami day 2**, **Hoxton Breakout day 1**, **Hoxton Breakout day 2**, and **Hoxton Revenge**.
      - **Hoxton** is unplayable until **Hoxton Breakout day 1** has been completed.
-     - Killing **Hector** removes his heists from the pool, but adds **Cook Off** to the pool.
+     - Killing **Hector** removes his heists from the pool, but adds **Bain: Cook Off** to the pool.
      - Rescuing **Bain** removes all Dentist heists from the pool, potentially locking this campaign.
   2. **Silk Road**: Requires you to complete **Border Crossing**, **San Martin Bank**, **Breakfast in Tijuana**, and **Buluc's Mansion**.
      - **Border Crossing** requires you to have played **Hell's Island**.
