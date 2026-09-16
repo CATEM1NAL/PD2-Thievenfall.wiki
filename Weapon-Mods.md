@@ -1,0 +1,18 @@
+Weapon mods have received some quality of life changes and a complete rebalance to emphasise different weapon builds and aesthetic choice. The biggest change is that weapon mods are no longer consumable, but permanent unlocks - when you gain a new weapon mod, either by receiving it as an end of heist drop, from a side job, or simply by unlocking it with C-Stacks, you will have access to that mod permanently.
+
+# Gadgets
+Lasers now give accuracy while lights give stability and come in two flavours, +8 with -1 concealment or +4 with no concealment penalty. Combined modules give +4/+4 to accuracy/stability but have a -2 concealment penalty.
+
+# Magazines
+Smaller magazines reload faster, bigger magazines reload slower. Speed Pull mags give a smaller speed bonus than reduced capacity mags, but won't change your magazine size.
+
+# Sights
+Sights now come in three main categories:
+- Low magnification (1.5x): +4 stability.
+- Medium magnification (2.5x): +8 stability.
+- High magnification (3.25x): +8 accuracy.
+- Hybrid (4.5x & piggy back sight): +4 accuracy, +4 stability.
+- Scope (10x): +8 accuracy, +4 stability.
+
+# Secondary Sights
+Secondary sights effectively allow you to "convert" your sight's main stats into a different stat. The 45 degree red dot sights convert 4 accuracy into 4 stability, while the magnifiers (only available with sights below 3.25x) convert 4 stability into 4 accuracy.
