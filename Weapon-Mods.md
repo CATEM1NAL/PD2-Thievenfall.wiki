@@ -1,7 +1,7 @@
 Weapon mods have received some quality of life changes and a complete rebalance to emphasise different weapon builds and aesthetic choice. The biggest change is that weapon mods are no longer consumable, but permanent unlocks - when you gain a new weapon mod, either by receiving it as an end of heist drop, from a side job, or simply by unlocking it with C-Stacks, you will have access to that mod permanently.
 
 # Gadgets
-Lasers now give accuracy while lights give stability and come in two flavours, +8 with -1 concealment or +4 with no concealment penalty. Combined modules give +4/+4 to accuracy/stability but have a -2 concealment penalty.
+Lasers now give accuracy while lights give stability. Both gadgets come in two flavours, +8 with -1 concealment or +4 with no concealment penalty. Combined modules give +4/+4 to accuracy/stability but have a -2 concealment penalty.
 
 # Magazines
 Smaller magazines reload faster, bigger magazines reload slower. Speed Pull mags give a smaller speed bonus than reduced capacity mags, but won't change your magazine size.
