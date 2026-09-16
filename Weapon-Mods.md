@@ -7,7 +7,7 @@ Lasers now give accuracy while lights give stability. Both gadgets come in two f
 Smaller magazines reload faster, bigger magazines reload slower. Speed Pull mags give a smaller speed bonus than reduced capacity mags, but won't change your magazine size.
 
 # Sights
-Sights now come in three main categories:
+Sights now come in five main categories:
 - Low magnification (1.5x): +4 stability.
 - Medium magnification (2.5x): +8 stability.
 - High magnification (3.25x): +8 accuracy.
