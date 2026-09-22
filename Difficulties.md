@@ -79,4 +79,4 @@ Uncuff timer is **40** seconds.
 Friendly fire deals **100%** damage.  
 No grace period on armour break/revive.  
 Players are revived with between **50%** and **1%** health.  
-EXP gain is **4x**. Money gain is **13x**.
+EXP gain is **5x**. Money gain is **15x**.
