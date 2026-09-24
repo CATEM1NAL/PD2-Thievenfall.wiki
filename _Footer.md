@@ -1,1 +1,1 @@
-**[Latest Release](https://github.com/CATEM1NAL/PD2-Criminal-Dusk/releases/latest)** • **[Discord](https://discord.com/invite/gzWsWNA)** • **[Other Projects](https://ema.stupidcat.uk/)**
+**[Latest Release](https://github.com/CATEM1NAL/PD2-Thievenfall/releases/latest)** • **[Discord](https://discord.com/invite/gzWsWNA)** • **[Other Projects](https://ema.stupidcat.uk/)**
