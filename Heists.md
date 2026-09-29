@@ -12,7 +12,7 @@ As part of the campaign setup, down time is now persistent - if you finish a hei
 The campaign is structurally divided into "chapters":
 
 ## PAYDAY: The Heist
-The first five heists are **First World Bank**, **Panic Room**, **Counterfeit**, **Undercover**, and **No Mercy**. The versions of these heists in PAYDAY 2 don't really have any ties to PAYDAY 2's story, so they can conceivably be recreations of the PDTH heists. The heist order is representative of the order found in PDTH's menu.
+The first six heists are **First World Bank**, **Panic Room**, **Diamond Heist**, **Counterfeit**, **Undercover**, and **No Mercy**. The versions of these heists in PAYDAY 2 don't really have any ties to PAYDAY 2's story, so they can conceivably be recreations of the PDTH heists. The heist order is representative of the order found in PDTH's menu.
 
 During this section of the campaign, the difficulty names are replaced with PDTH equivalents. Each heist goes up in difficulty and failing one skips the rest of this chapter.
 
