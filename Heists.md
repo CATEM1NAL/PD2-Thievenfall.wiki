@@ -3,7 +3,7 @@ Most heists have been renamed from their original counterparts to be more intere
 Every heist has had a new default outfit set, though a lot of heists have their default outfit set to the default suit. This won't be visually apparent unless you have a mod that forces default outfits to be equipped, as custom suits will still take priority over them.
 
 # Campaign
-Instead of being able to choose which heists you want to play, the game is structured into a linear campaign. Each player saves their own campaign progress individually. If you don't own the DLC for the next heist, it will be skipped.
+Instead of being able to choose which heists you want to play, the game is structured into a linear campaign. Each player saves their own campaign progress individually. If you don't own the DLC for the next heist, it will be skipped. It's highly recommended that you own all the heist DLC for the complete experience.
 
 As part of the campaign setup, down time is now persistent - if you finish a heist with 5 seconds left, you start the next heist with 5 seconds of down time. If you finish a heist in custody, you start the next heist in custody. Failing a heist moves you backwards one heist and resets your down time, while finishing a heist moves you forward.
 
