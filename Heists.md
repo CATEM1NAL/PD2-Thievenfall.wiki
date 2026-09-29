@@ -17,15 +17,15 @@ The first six heists are **First World Bank**, **Panic Room**, **Diamond Heist**
 During this section of the campaign, the difficulty names are replaced with PDTH equivalents. Each heist goes up in difficulty and failing one skips the rest of this chapter.
 
 ## Crash Course
-Heists 6 to 8 are the tutorials. Primarily because I thought this would be funny, and partly because even Dallas in these tutorials is incredulous at Bain forcing him to learn the ropes, so canonically this DOES happen.
+Heists 7 to 9 are the tutorials. Primarily because I thought this would be funny, and partly because even Dallas in these tutorials is incredulous at Bain forcing him to learn the ropes, so canonically this DOES happen.
 
 During this section of the campaign, failing does not move you backwards.
 
 ## Launch Heists
-Heists 9 to 13 are Vlad's early heists, with Harvest & Trustee in the middle to break it up. These heists are canonically the first thing the gang ever did in D.C., with Four Stores' intro lines even saying that it is *the* very first heist. Heists 14 to 20 are a mix of Hector and Elephant heists, ending on Rats day 1.
+Heists 10 to 14 are Vlad's early heists, with Harvest & Trustee in the middle to break it up. These heists are canonically the first thing the gang ever did in D.C., with Four Stores' intro lines even saying that it is *the* very first heist. Heists 14 to 20 are a mix of Hector and Elephant heists, ending on Rats day 1.
 
 ## Post Launch
-Everything from heist 21 onwards is post-launch content, which canonically happen in the order that they were released.
+Everything from heist 22 onwards is post-launch content, which canonically happen in the order that they were released.
 
 ## Bopocalypse
 The post-2019 DLC heists are hard to pin down on a timeline because Starbreeze claimed that they occurred at the same time as the final heists, around the time of Hell's Island. I chose to depict this as multiple smaller campaigns occurring side-by-side, starting after Shacklethorne Auction.
