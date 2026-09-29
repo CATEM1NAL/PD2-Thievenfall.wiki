@@ -1,6 +1,4 @@
-Most heists haven't received any major changes outside of a few global changes to how the game works. The biggest of these is the removal of stealth from most heists in the game - after masking up the heist will automatically go loud after a few seconds. You can tell which heists allow stealth, as they will have the usual "stealth is an option" message at the bottom of the briefing. Forced loud heists will not have this. If your HUD supports the "mask up" prompt while unmasked, it will also tell you whether masking up will go loud or not.
-
-A select few heists that force you to start masked up in vanilla have had their spawns changed to start unmasked instead. These are **Train Heist**, **The Diamond**, **Bomb: Dockyard**, **Murky Station**, **Yacht Heist**, **Diamond Heist**, **Border Crossing**, **Breakfast in Tijuana**, **Buluc's Mansion** and **Lost in Transit**.
+**Most heists have been renamed from their original counterparts to be more interesting or better reflect their role in the narrative. This page will use the vanilla heist names for the purpose of recognition to long time players.**
 
 Every heist has had a new default outfit set, though a lot of heists have their default outfit set to the default suit. This won't be visually apparent unless you have a mod that forces default outfits to be equipped, as custom suits will still take priority over them.
 
