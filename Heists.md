@@ -22,7 +22,7 @@ Heists 7 to 9 are the tutorials. Primarily because I thought this would be funny
 During this section of the campaign, failing does not move you backwards.
 
 ## Launch Heists
-Heists 10 to 14 are Vlad's early heists, with Harvest & Trustee in the middle to break it up. These heists are canonically the first thing the gang ever did in D.C., with Four Stores' intro lines even saying that it is *the* very first heist. Heists 14 to 20 are a mix of Hector and Elephant heists, ending on Rats day 1.
+Heists 10 to 14 are Vlad's early heists, with Harvest & Trustee in the middle to break it up. These heists are canonically the first thing the gang ever did in D.C., with Four Stores' intro lines even saying that it is *the* very first heist. Heists 15 to 21 are a mix of Hector and Elephant heists, ending on Rats day 1.
 
 ## Post Launch
 Everything from heist 22 onwards is post-launch content, which canonically happen in the order that they were released.
