@@ -1,7 +1,17 @@
 All weapons have been reworked around the enemy changes, and their stats now fall into more clean categories. There are a lot of changes here, so we'll start with the most general changes:
 
 # Accuracy
-Weapon accuracy has been made worse across the board to reduce the laserness that PAYDAY 2 weapons normally have. Additionally the accuracy is now more heavily affected by stance modifiers - moving doubles your bullet spread, while crouching halves it. Aiming down sights decreases spread by a further **50%**.
+Weapon accuracy has been made worse across the board to reduce the laserness that PAYDAY 2 weapons normally have. Additionally the accuracy is now more heavily affected by stance modifiers - moving generally increases your bullet spread, while crouching 
+reduces it. Aiming down sights decreases spread even further.
+
+**Assault**: Jack of all trades. Generally decent but spread gets a little high while moving.
+**LMGs**: Spread is a bit gimmicky, as it *improves* while moving.
+**Shotguns**: Unaffected by moving, spread is a little worse than assault weapons.
+**Precision**: Terrible while moving, very accurate while standing still. Crouch and/or ADS if possible.
+**Pistols**: Worse than assault weapons, but affected less by movement.
+**Revolvers**: Precision rifles of the pistol world. Don't move while shooting, crouch and/or ADS if possible.
+**SMGs**: Slightly worse than pistols, but unaffected by movement.
+**Special**: Mostly unaffected by spread and crouching has no effect. Standing still and ADS will still decrease what little spread these weapons have.
 
 # Movement Speed
 All weapon categories have a movement speed penalty, with the bigger weapons having bigger penalties. Melee is not affected by this.
