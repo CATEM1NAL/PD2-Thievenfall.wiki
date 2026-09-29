@@ -1,4 +1,4 @@
-**Most heists have been renamed from their original counterparts to be more interesting or better reflect their role in the narrative. This page will use the vanilla heist names for the purpose of recognition to long time players.**
+Most heists have been renamed from their original counterparts to be more interesting or better reflect their role in the narrative. This page will use the vanilla heist names for the purpose of recognition to long time players.
 
 Every heist has had a new default outfit set, though a lot of heists have their default outfit set to the default suit. This won't be visually apparent unless you have a mod that forces default outfits to be equipped, as custom suits will still take priority over them.
 
