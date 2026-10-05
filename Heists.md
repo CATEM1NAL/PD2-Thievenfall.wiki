@@ -25,6 +25,11 @@ Heists 10 to 14 are Vlad's early heists, with Harvest & Trustee in the middle to
 ## Post Launch
 Everything from heist 22 onwards is post-launch content, which canonically happen in the order that they were released.
 
+## Getting Sidetracked
+The new heist by Sidetrack is an outlier, as it is set during the Bain era. There isn't a lot of information to go off in regards to when this heist takes place, but there's enough to give it a general time period - the conversation between Bain and Locke during the Under The Hammer trailer firmly sets that specific conversation during the Hoxton Housewarming event, which occurred in October 2016. Before cutting back to the events of the heist itself, it says "YEAR**S** EARLIER", which by definition means it cannot have happened during 2015.
+
+While the store page for the DLC includes screenshots of random heisters from later in the timeline (thus making them invalid for determining when the heist takes place), the trailer itself has a very consistent set of heisters featured - Dallas, Chains, Wolf, and _Hoxton_. If we're to take the trailer at face value, then this means Hoxton Breakout must have already taken place. Hoxton Breakout happened on October 27th 2014, and the first heist of 2015 was The Bomb, released on January 22nd 2015. This seems to be the most realistic time window for this heist to occur, though the exact placement of the heist is up for debate. It was placed directly after Breakout day 2 here for pacing reasons, as the only two heists between Breakout day 2 and The Bomb are White Xmas and The Diamond.
+
 ## Bopocalypse
 The post-2019 DLC heists are hard to pin down on a timeline because Starbreeze claimed that they occurred at the same time as the final heists, around the time of Hell's Island. I chose to depict this as multiple smaller campaigns occurring side-by-side, starting after Shacklethorne Auction.
 
