@@ -1,6 +1,6 @@
 Most heists have been renamed from their original counterparts to be more interesting or better reflect their role in the narrative. This wiki uses the vanilla heist names for the purpose of recognition to long time players, but the names on this page may not match those found in-game.
 
-Every heist has had a new default outfit set, though a lot of heists have their default outfit set to the default suit. This won't be visually apparent unless you have a mod that forces default outfits to be equipped, as custom suits will still take priority over them.
+Every heist has received a new default outfit, though a lot of heists have their default outfit set to the default suit. This won't be visually apparent unless you have a mod that forces default outfits to be equipped, as custom suits will still take priority over them.
 
 # Campaign
 Instead of being able to choose which heists you want to play, the game is structured into a linear campaign. Each player saves their own campaign progress individually. If you don't own the DLC for the next heist, it will be skipped. It's highly recommended that you own all the heist DLC for the complete experience.
