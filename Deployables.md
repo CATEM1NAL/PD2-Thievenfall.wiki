@@ -6,7 +6,7 @@ Doctor bags now start with **1** charge until you level the **Blood Bank** skill
 Pre-placed doctor bags carry **4** charges and grant the **Quick Fix Aced** effect. The asset to buy them requires the second level of Inside Man.
 
 # First Aid Kits (Mastermind)
-Number of FAKs has changed from **4**/**11**/**14** to **4**/**7**/**10**. An unused skill has been restored that gives FAKs a chance to restore a down on use.
+Number of FAKs has changed from **4**/**11**/**14** to **4**/**7**/**10**. A new skill has been added that allows you to recover down time.
 
 # Ammo Bags (Enforcer)
 Ammo bags now start with **150%** ammo until you level the **Extra Lead** skill. This increases the max ammo to **300%** and then **450%**. The **Stockpile** skill allows you to carry up to **3** ammo bags, for a total of **1350%** ammo.
