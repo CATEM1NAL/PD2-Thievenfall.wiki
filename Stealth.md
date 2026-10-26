@@ -15,8 +15,8 @@ Cameras now rotate! The speed of rotation is randomised, so some cameras may rot
 # Pagers
 Answering pagers works the same as in vanilla, but failing to answer a pager will have different effects depending on the game state. In the main campaign, each pager you don't answer will increase the difficulty and additionally consume a certain number of pagers, based on your current difficulty.
 
-On **Normal** and **Hard**, failing to answer a pager will consume **1** pager.
-On **Very Hard** and **OVERKILL**, failing to answer a pager will consume **2** pagers.
+On **Normal** and **Hard**, failing to answer a pager will consume **1** pager.  
+On **Very Hard** and **OVERKILL**, failing to answer a pager will consume **2** pagers.  
 On **Mayhem** and **Death Wish**, failing to answer a pager will consume **3** pagers.
 
 As the difficulty cannot increase during the post-game, failing to answer any pager will have the vanilla effect of immediately sounding the alarm.
