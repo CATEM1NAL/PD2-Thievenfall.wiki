@@ -9,6 +9,7 @@ Uncuff timer is **10** seconds.
 Friendly fire deals **10%** damage.  
 Grace period on armour break/revive lasts **2** seconds.  
 Players are revived with between **100%** and **50%** health.  
+Pagers take **12** seconds to go off and consume **1** pager if unanswered.  
 EXP gain is **1x**. Money gain is **10x**.
 
 # Hard
@@ -19,6 +20,7 @@ Uncuff timer is **15** seconds.
 Friendly fire deals **20%** damage.  
 Grace period on armour break/revive lasts **1.5** seconds.  
 Players are revived with between **90%** and **50%** health.  
+Pagers take **11.25** seconds to go off and consume **1** pager if unanswered.  
 EXP gain is **1.5x**. Money gain is **10.5x**.
 
 # Very Hard
@@ -31,6 +33,7 @@ Uncuff timer is **20** seconds.
 Friendly fire deals **30%** damage.  
 Grace period on armour break/revive lasts **1** second.  
 Players are revived with between **80%** and **40%** health.  
+Pagers take **10.5** seconds to go off and consume **2** pagers if unanswered.  
 EXP gain is **2x**. Money gain is **11x**.
 
 # OVERKILL
@@ -43,6 +46,7 @@ Uncuff timer is **25** seconds.
 Friendly fire deals **40%** damage.  
 Grace period on armour break/revive lasts **0.75** seconds.  
 Players are revived with between **70%** and **30%** health.  
+Pagers take **9.75** seconds to go off and consume **2** pagers if unanswered.  
 EXP gain is **2.5x**. Money gain is **11.5x**.
 
 # Mayhem
@@ -55,6 +59,7 @@ Uncuff timer is **30** seconds.
 Friendly fire deals **50%** damage.  
 Grace period on armour break/revive lasts **0.5** seconds.  
 Players are revived with between **60%** and **20%** health.  
+Pagers take **9** seconds to go off and consume **3** pagers if unanswered.  
 EXP gain is **3x**. Money gain is **12x**.
 
 # Death Wish
@@ -67,6 +72,7 @@ Uncuff timer is **35** seconds.
 Friendly fire deals **75%** damage.  
 Grace period on armour break/revive lasts **0.25** seconds.  
 Players are revived with between **50%** and **10%** health.  
+Pagers take **8.25** seconds to go off and consume **3** pagers if unanswered.  
 EXP gain is **3.5x**. Money gain is **12.5x**.
 
 # Death Sentence
@@ -79,4 +85,5 @@ Uncuff timer is **40** seconds.
 Friendly fire deals **100%** damage.  
 No grace period on armour break/revive.  
 Players are revived with between **50%** and **1%** health.  
+Pagers take **7.5** seconds to go off and consume **4** pagers if unanswered.  
 EXP gain is **5x**. Money gain is **15x**.
