@@ -13,7 +13,9 @@ Four Stores is the only heist that can be consistently done unmasked. Ukrainian 
 Cameras now rotate! The speed of rotation is randomised, so some cameras may rotate very slowly while others may rotate very quickly. They will always stop and wait for **5** seconds after fully rotating before they start rotating again.
 
 # Pagers
-Answering pagers works the same as in vanilla, but failing to answer a pager will have different effects depending on the game state. In the main campaign, each pager you don't answer will increase the difficulty and additionally consume a certain number of pagers, based on your current difficulty.
+The amount of time you have to answer a pager varies with difficulty, starting at **12** seconds on Normal and decreasing by **0.75** seconds for each difficulty above it, down to **8.25** seconds on Death Wish and **7.5** seconds during the post-game.
+
+Failing to answer a pager will have different effects depending on the game state. In the main campaign, each pager you don't answer will increase the difficulty and additionally consume a certain number of pagers, based on your current difficulty.
 
 On **Normal** and **Hard**, failing to answer a pager will consume **1** pager.  
 On **Very Hard** and **OVERKILL**, failing to answer a pager will consume **2** pagers.  
