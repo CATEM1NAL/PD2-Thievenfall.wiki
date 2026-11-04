@@ -1,3 +1,5 @@
+**While this whole mod is work in progress, weapon mods are especially early and unfinished!**
+
 Weapon mods have received some quality of life changes and a complete rebalance to emphasise different weapon builds and aesthetic choice. The biggest change is that weapon mods are no longer consumable, but permanent unlocks - when you gain a new weapon mod, either by receiving it as an end of heist drop, from a side job, or simply by unlocking it with C-Stacks, you will have access to that mod permanently.
 
 # Barrels
