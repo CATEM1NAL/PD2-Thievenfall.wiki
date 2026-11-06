@@ -23,4 +23,4 @@ Sights now fall into one of five main categories:
 - Scope (6.25x): +8 accuracy, +4 stability.
 
 # Secondary Sights
-Secondary sights effectively allow you to "convert" your sight's main stats into a different stat. The 45 degree red dot sights convert 4 accuracy into 4 stability, while the magnifiers (only available with sights below 3.25x) convert 4 stability into 4 accuracy.
+Secondary sights effectively allow you to "convert" your sight's main stats into a different stat. The 45 degree red dot sights convert 4 accuracy into 4 stability, while the magnifiers (only available with sights below 2.5x) convert 4 stability into 4 accuracy.
