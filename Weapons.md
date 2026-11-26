@@ -1,6 +1,6 @@
 All weapons have been reworked around the enemy changes, and their stats now fall into more clean categories. There are a lot of changes here, so we'll start with the most general changes:
 
-# Realistic Magazines
+# Magazines
 Magazines are now simulated, so reloading with a half full magazine will retain a half full mag in your inventory. The magazine with the lowest capacity will be refilled by ammo pickups. If a weapon has a reload animation that depicts the magazine being thrown away, the magazine will be completely dumped and you will lose all unfired ammo left in it. Additionally most weapons can now hold a bullet in the chamber, while not applying to weapons where it logically wouldn't make sense (open bolt weapons, revolvers, bows, etc).
 
 # Accuracy
