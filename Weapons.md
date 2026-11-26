@@ -1,5 +1,8 @@
 All weapons have been reworked around the enemy changes, and their stats now fall into more clean categories. There are a lot of changes here, so we'll start with the most general changes:
 
+# Realistic Magazines
+Magazines are now simulated, so reloading with a half full magazine will retain a half full mag in your inventory. The magazine with the lowest capacity will be refilled by ammo pickups. If a weapon has a reload animation that depicts the magazine being thrown away, the magazine will be completely dumped and you will lose all unfired ammo left in it. Additionally most weapons can now hold a bullet in the chamber, while not applying to weapons where it logically wouldn't make sense (open bolt weapons, revolvers, bows, etc).
+
 # Accuracy
 Weapon accuracy has been made worse across the board to reduce the laserness that PAYDAY 2 weapons normally have. Additionally the accuracy is now more heavily affected by stance modifiers - moving generally increases your bullet spread, while crouching 
 reduces it. Aiming down sights decreases spread even further.
@@ -15,12 +18,6 @@ reduces it. Aiming down sights decreases spread even further.
 
 # Movement Speed
 All weapon categories have a movement speed penalty, with the bigger weapons having bigger penalties. Melee is not affected by this.
-
-# Mag Dumping
-By default, all weapons now lose all ammo left in the mag when you reload. Weapons with animations where you clearly retain ammo or weapons where you hand-load rounds are not affected by this.
-
-# Tactical Reloads
-By default, all weapons can now hold an extra bullet in the chamber if you reload with at least one bullet left. Weapons where this would logically not apply (open bolt weapons, revolvers, bows, etc) do not have this feature.
 
 # Melee
 Feels smoother across the board. Melee is now treated as its own weapon slot and you can sprint with them. Charge speeds have been improved for all melee weapons (though the bonus from charging is nowhere near as large) and the time between melee attacks has also been adjusted to better match the actual animations, which is especially noticeable for any weapon using the axe animation set (the time between swings is *much* faster now).
