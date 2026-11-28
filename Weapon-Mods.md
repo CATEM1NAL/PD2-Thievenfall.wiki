@@ -1,6 +1,6 @@
 **While this whole mod is work in progress, weapon mods are especially early and unfinished!**
 
-Weapon mods have received some quality of life changes and a complete rebalance to emphasise different weapon builds and aesthetic choice. The biggest change is that weapon mods are no longer consumable, but permanent unlocks - when you gain a new weapon mod, either by receiving it as an end of heist drop, from a side job, or simply by unlocking it with C-Stacks, you will have access to that mod permanently.
+Weapon mods have received some quality of life changes and a complete rebalance to emphasise different weapon builds and aesthetic choice. The biggest change is that weapon mods are no longer consumable, but permanent unlocks - when you gain a new weapon mod, either by receiving it as an end of heist drop or by unlocking it with C-Stacks, you will have access to that mod permanently.
 
 # Barrels
 DMR kits now reduce your fire rate and increase damage substantially while reducing ammo pickup and slightly decreasing your movement speed to a similar level of precision rifles. Short barrels do the opposite, decreasing damage but increasing your fire rate and slightly increasing ammo pickup while increasing movement speed close that of SMGs. Some weapons that previously did *not* have DMR kits but *did* have sniper barrels (Clarion, Lion's Roar) have had their sniper barrels turned into DMR kits, stat wise. 
