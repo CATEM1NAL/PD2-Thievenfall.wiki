@@ -1,4 +1,4 @@
-In vanilla the safe house doesn't really do a whole lot and you never need to actually engage with it as a mechanic to do anything. Even the secret, which previously required Scarface's room to be fully upgraded, hasn't required upgrades since 2020. All you need are the trophies (we'll get to those later...) and you can set up the secret.
+In vanilla the safe house doesn't really do a whole lot and you never need to actually engage with it as a mechanic to do anything. Even the secret, which previously required Scarface's room to be fully upgraded, hasn't required upgrades since 2020. All you need are the trophies and you can set up the secret.
 
 As every infamy now requires $200m in offshore, money tends to be the limiting factor. To rectify this somewhat, the safehouse has been given a new purpose - boosting your money gain.
 
