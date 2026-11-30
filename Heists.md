@@ -5,7 +5,7 @@ Every heist has received a new default outfit, though a lot of heists have their
 # Campaign
 Instead of being able to choose which heists you want to play, the game is structured into a linear campaign. Progress is synced between clients and hosts if their current campaign progress is the same, otherwise progress is not saved for clients. If you don't own the DLC for the next heist, it will be skipped. It's highly recommended that you own all the heist DLC for the complete experience.
 
-As part of the campaign setup, down time is now persistent - if you finish a heist with 5 seconds left, you start the next heist with 5 seconds of down time. If you finish a heist in custody, you start the next heist in custody. Failing a heist moves you backwards one heist and resets your down time, while finishing a heist moves you forward.
+As part of the campaign setup, down time is now persistent - if you finish a heist with 5 seconds left, you start the next heist with 5 seconds of down time. If you finish a heist in custody, you start the next heist in custody.
 
 The campaign is structurally divided into "chapters":
 
@@ -17,7 +17,7 @@ During this section of the campaign, the difficulty names are replaced with PDTH
 ## Crash Course
 Heists 7 to 9 are the tutorials. Primarily because I thought this would be funny, and partly because even Dallas in these tutorials is incredulous at Bain forcing him to learn the ropes, so canonically this DOES happen.
 
-During this section of the campaign, failing does not move you backwards. This section is skipped in multiplayer.
+This section is skipped in multiplayer.
 
 ## Launch Heists
 Heists 10 to 14 are Vlad's early heists, with Harvest & Trustee in the middle to break it up. These heists are canonically the first thing the gang ever did in D.C., with Four Stores' intro lines even saying that it is *the* very first heist. Heists 15 to 21 are a mix of Hector and Elephant heists, ending on Rats day 1.
