@@ -7,7 +7,7 @@ Only shields and snipers will spawn.
 Flashbangs take **5** seconds to detonate.  
 Uncuff timer is **10** seconds.  
 Friendly fire deals **10%** damage.  
-Grace period on armour break/revive lasts **2** seconds.  
+Grace period on armour break lasts **2** seconds.  
 Players are revived with between **100%** and **50%** health.  
 Pagers take **12** seconds to go off and consume **1** pager if unanswered.  
 EXP gain is **1x**. Money gain is **10x**.
@@ -18,7 +18,7 @@ Tasers take **10** seconds to down you.
 Flashbangs take **4.5** seconds to detonate.  
 Uncuff timer is **15** seconds.  
 Friendly fire deals **20%** damage.  
-Grace period on armour break/revive lasts **1.5** seconds.  
+Grace period on armour break lasts **1.5** seconds.  
 Players are revived with between **90%** and **50%** health.  
 Being revived will always reduce your down timer by at least **1** second.  
 Pagers take **11.25** seconds to go off and consume **1** pager if unanswered.  
@@ -32,7 +32,7 @@ Cloakers will drop a smoke grenade when kicking a player.
 Flashbangs take **4** seconds to detonate.  
 Uncuff timer is **20** seconds.  
 Friendly fire deals **30%** damage.  
-Grace period on armour break/revive lasts **1** second.  
+Grace period on armour break lasts **1** second.  
 Players are revived with between **80%** and **40%** health.  
 Being revived will always reduce your down timer by at least **2** seconds.  
 Pagers take **10.5** seconds to go off and consume **2** pagers if unanswered.  
@@ -46,7 +46,7 @@ Cloakers will drop a smoke grenade when kicking a player.
 Flashbangs take **3.5** seconds to detonate.  
 Uncuff timer is **25** seconds.  
 Friendly fire deals **40%** damage.  
-Grace period on armour break/revive lasts **0.75** seconds.  
+Grace period on armour break lasts **0.75** seconds.  
 Players are revived with between **70%** and **30%** health.  
 Being revived will always reduce your down timer by at least **3** seconds.  
 Pagers take **9.75** seconds to go off and consume **2** pagers if unanswered.  
@@ -60,7 +60,7 @@ Cloakers will drop a smoke grenade or a molotov when kicking a player.
 Flashbangs take **3** seconds to detonate.  
 Uncuff timer is **30** seconds.  
 Friendly fire deals **50%** damage.  
-Grace period on armour break/revive lasts **0.5** seconds.  
+Grace period on armour break lasts **0.5** seconds.  
 Players are revived with between **60%** and **20%** health.  
 Being revived will always reduce your down timer by at least **4** seconds.  
 Pagers take **9** seconds to go off and consume **3** pagers if unanswered.  
@@ -74,7 +74,7 @@ Cloakers will drop a smoke grenade or a molotov when kicking a player.
 Flashbangs take **2.5** seconds to detonate.  
 Uncuff timer is **35** seconds.  
 Friendly fire deals **75%** damage.  
-Grace period on armour break/revive lasts **0.25** seconds.  
+Grace period on armour break lasts **0.25** seconds.  
 Players are revived with between **50%** and **10%** health.  
 Being revived will always reduce your down timer by at least **5** seconds.  
 Pagers take **8.25** seconds to go off and consume **3** pagers if unanswered.  
@@ -88,7 +88,7 @@ Cloakers will drop a smoke grenade, molotov, or explode when kicking a player.
 Flashbangs take **2** seconds to detonate.  
 Uncuff timer is **40** seconds.  
 Friendly fire deals **100%** damage.  
-No grace period on armour break/revive.  
+No grace period on armour break.  
 Players are revived with between **50%** and **1%** health.  
 Being revived will always reduce your down timer by at least **6** seconds.  
 Pagers take **7.5** seconds to go off and consume **4** pagers if unanswered.  
