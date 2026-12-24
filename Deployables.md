@@ -22,6 +22,9 @@ No longer consumes ammo to place. Silent sentries have been removed from the gam
 # ECM Jammers (Ghost)
 Can't jam cameras or use feedback by default, these features now require skills.
 
+# Spy Cameras
+Unchanged.
+
 # Armor Bag
 Removed from the game.
 
